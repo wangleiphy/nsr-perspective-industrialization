@@ -1,60 +1,31 @@
-% Figure: the discovery loop (agentic loop = scientific loop), its verifiers, and the outer loop.
-% Inspired by the "The loop" slides (agentic loop, scientific method, qubit calibration loop) in the
-% "Physics at the Dawn of AGI" Keynote; icons from the same slides.
+% Figure: the discovery loop, drawn in the spirit of the DMFT self-consistency-loop diagrams:
+% a single circle with a few high-level boxes on it, plus the outer training loop.
 \begin{tikzpicture}[x=1cm,y=1cm,
-    st/.style={draw=#1,line width=1.1pt,rounded corners=4pt,fill=white,align=center,
-               inner sep=3.5pt,minimum width=2.25cm},
-    ag/.style={font=\small\bfseries},
-    sc/.style={font=\scriptsize\itshape,text=gray!35!black},
-    lp/.style={line width=2.0pt,-{Stealth[length=7pt,width=7pt]}},
-    outer/.style={line width=1.2pt,dashed,draw=agentred!80,-{Stealth[length=6pt,width=6pt]}},
-    envtxt/.style={font=\footnotesize,align=left,anchor=west}]
+    box/.style={draw=#1,line width=1.2pt,rounded corners=5pt,fill=white,align=center,
+                inner sep=5pt,font=\small},
+    lp/.style={line width=2.2pt,draw=gray!60,-{Stealth[length=8pt,width=8pt]}},
+    outer/.style={line width=1.3pt,dashed,draw=agentred!75,-{Stealth[length=7pt,width=7pt]}}]
 
-  \def\R{3.3}
+  \def\R{3.0}
 
-  % ---------------- engine: frozen foundation model + context ----------------
-  \node[draw=expcol,line width=1.3pt,fill=expcol!6,rounded corners=8pt,align=center,
-        minimum width=2.7cm,minimum height=1.7cm] (llm) at (0,0)
-       {\small\textbf{foundation model}\\[2pt] $p_\theta$ \;{\scriptsize(frozen)}\\[2pt]
-        {\scriptsize\textcolor{gray!30!black}{+ context: goals,}}\\[-2pt]{\scriptsize\textcolor{gray!30!black}{skills, memory}}};
+  % loop arcs (clockwise), leaving room for the boxes
+  \draw[lp] (55:\R)   arc[start angle=55,   end angle=15,   radius=\R];
+  \draw[lp] (-15:\R)  arc[start angle=-15,  end angle=-57,  radius=\R];
+  \draw[lp] (-123:\R) arc[start angle=-123, end angle=-165, radius=\R];
+  \draw[lp] (165:\R)  arc[start angle=165,  end angle=125,  radius=\R];
 
-  % ---------------- loop arcs (clockwise) ----------------
-  \draw[lp,draw=gray!55] (68:\R)   arc[start angle=68,  end angle=36,   radius=\R];
-  \draw[lp,draw=gray!55] (-36:\R)  arc[start angle=-36, end angle=-68,  radius=\R];
-  \draw[lp,draw=gray!55] (-112:\R) arc[start angle=-112,end angle=-171, radius=\R];
-  \draw[lp,draw=gray!55] (171:\R)  arc[start angle=171, end angle=112,  radius=\R];
+  % the four stations
+  \node[box=expcol]   (fm)  at (90:\R)  {\textbf{Foundation model}\\[-1pt]{\footnotesize propose}};
+  \node[box=compcol]  (act) at (0:\R)   {\textbf{Act}\\[-1pt]{\footnotesize compute, measure}};
+  \node[box=agentred] (ver) at (-90:\R) {\textbf{Verification}\\[-1pt]{\footnotesize proof checker,}\\[-2pt]{\footnotesize simulation, Nature}};
+  \node[box=gray!60]  (ctx) at (180:\R) {\textbf{Context}\\[-1pt]{\footnotesize revise}};
 
-  % ---------------- stations: agent verb / scientific-method counterpart ----------------
-  \node[st=theorycol] (prop) at (90:\R)  {\textcolor{theorycol!85!black}{\small\bfseries Propose}\\[-1pt]{\scriptsize\itshape hypothesis, code, proof}};
-  \node[st=compcol]   (act)  at (25:\R)  {\textcolor{compcol!85!black}{\small\bfseries Act}\\[-1pt]{\scriptsize\itshape compute, measure}};
-  \node[st=compcol]   (obs)  at (-25:\R) {\textcolor{compcol!85!black}{\small\bfseries Observe}\\[-1pt]{\scriptsize\itshape data, outputs}};
-  \node[st=agentred]  (ver)  at (-90:\R) {\textcolor{agentred}{\small\bfseries Verify}\\[-1pt]{\scriptsize\itshape compare, accept/reject}};
-  \node[st=expcol]    (upd)  at (180:\R) {\textcolor{expcol}{\small\bfseries Revise}\\[-1pt]{\scriptsize\itshape update context}};
+  % centre
+  \node[font=\itshape,text=gray!35!black] at (0,0.22) {discovery loop};
+  \node[font=\small,text=gray!35!black] at (0,-0.3) {cost per lap $c$};
 
-  % ---------------- environment = the verifiers ----------------
-  \def\ex{7.75}
-  \node[draw=gray!50,line width=0.9pt,rounded corners=8pt,fill=gray!4,
-        minimum width=5.0cm,minimum height=5.6cm] (env) at (\ex,0) {};
-  \node[font=\small\bfseries,text=gray!30!black] at (\ex,2.45) {where feedback comes from};
-  \node at (\ex-1.8,1.25)  {\includegraphics[width=1.15cm]{figures/icon_theory.png}};
-  \node at (\ex-1.8,-0.05) {\includegraphics[width=1.15cm]{figures/icon_computation.png}};
-  \node at (\ex-1.8,-1.4)  {\includegraphics[width=1.15cm]{figures/icon_experiment.png}};
-  \node[envtxt] at (\ex-1.1,1.25)  {\textbf{\textcolor{theorycol!85!black}{proof checker}}\\ minutes, \$};
-  \node[envtxt] at (\ex-1.1,-0.05) {\textbf{\textcolor{compcol!85!black}{simulation}}\\ hours--days, \$\$};
-  \node[envtxt] at (\ex-1.1,-1.4)  {\textbf{\textcolor{expcol}{Nature}}\\ days--weeks, \$\$\$\$};
-  \node[font=\scriptsize\itshape,text=gray!30!black,align=center] at (\ex,-2.35)
-       {cost per lap $c$; \; laps $N\sim B/c$};
-
-  % excursion to the environment and back
-  \draw[lp,draw=compcol!70] (act.east) to[out=0,in=180] (\ex-2.55,1.0);
-  \draw[lp,draw=compcol!70] (\ex-2.55,-1.0) to[out=180,in=0] (obs.east);
-
-  % ---------------- outer loop: trajectories -> training -> stronger model ----------------
-  \node[draw=agentred!80,line width=1.0pt,rounded corners=6pt,fill=agentred!5,align=center,
-        font=\footnotesize] (train) at (-5.3,-3.3) {\textbf{training}\\ on research\\ trajectories};
-  \draw[outer] (ver.west) -- node[below=1pt,font=\scriptsize\itshape,text=agentred]
-       {verified trajectories} (train.east |- ver.west);
-  \draw[outer] (train.north) to[out=90,in=215] node[pos=0.12,left=3pt,font=\scriptsize\itshape,text=agentred,align=right]
-       {stronger\\ models} (llm.south west);
-  \node[font=\scriptsize\bfseries,text=agentred] at (-5.3,-4.3) {outer loop};
+  % outer loop: trajectories -> training -> stronger model
+  \draw[outer] (-122:\R+1.55) arc[start angle=-122, end angle=-238, radius=\R+1.55];
+  \node[font=\footnotesize\itshape,text=agentred,align=right,anchor=east] at (180:\R+1.65)
+       {research\\ trajectories\\ $\to$ training};
 \end{tikzpicture}

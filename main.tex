@@ -88,15 +88,13 @@ abstract. It is a loop, run many times.
 
 \begin{figure}[t]
   \centering
-  \resizebox{\textwidth}{!}{\input{fig_loop.tex}}
+  \resizebox{0.62\textwidth}{!}{\input{fig_loop.tex}}
   \caption{\textbf{The discovery loop.} An AI agent and the scientific method
-  run the same loop: propose, act, observe, verify, revise. A foundation model
-  with frozen parameters is the engine at the centre. The loop changes only its
-  context (goals, skills, memory), according to what the verifiers return.
-  Feedback comes from a proof checker, a simulation or Nature, at very
-  different costs per lap. An outer loop (dashed) feeds verified research
-  trajectories back into the training of stronger models. Icons from the
-  author's slides.}
+  run the same loop. A foundation model, with frozen parameters, proposes; the
+  proposal is acted on and verified, by a proof checker, a simulation or Nature;
+  the verdict revises the model's context, and the loop repeats. Progress is set
+  by the cost per lap. In an outer loop (dashed), verified research trajectories
+  train stronger foundation models.}
   \label{fig:loop}
 \end{figure}
 

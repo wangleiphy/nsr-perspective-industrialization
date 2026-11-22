@@ -107,3 +107,9 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
   developers "have so far not made fundamental science a primary target".
 - Industrialization now has three subsections: The engine; Physics is not mathematics; New bottlenecks.
 - The loop section flags that "intelligent enough" is the crux; the abstract names the engine.
+
+## v0.14 (2026-11-22)
+- Fig. 1 redrawn minimally, in the style of the DMFT self-consistency-loop diagrams: one circle with four boxes
+  (Foundation model: propose → Act → Verification: proof checker / simulation / Nature → Context: revise),
+  "discovery loop / cost per lap c" in the centre, and a dashed outer arc (research trajectories → training).
+  No icons. Shorter caption; the figure is set at 0.62 textwidth.
