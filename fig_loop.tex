@@ -1,10 +1,9 @@
 % Figure: the discovery loop, drawn in the spirit of the DMFT self-consistency-loop diagrams:
-% a single circle with a few high-level boxes on it, plus the outer training loop.
+% a single thick circle with four high-level boxes on it.
 \begin{tikzpicture}[x=1cm,y=1cm,
-    box/.style={draw=#1,line width=1.2pt,rounded corners=5pt,fill=white,align=center,
+    box/.style={draw=#1,line width=1.4pt,rounded corners=5pt,fill=white,align=center,
                 inner sep=5pt,font=\small},
-    lp/.style={line width=2.2pt,draw=gray!60,-{Stealth[length=8pt,width=8pt]}},
-    outer/.style={line width=1.3pt,dashed,draw=agentred!75,-{Stealth[length=7pt,width=7pt]}}]
+    lp/.style={line width=4.5pt,draw=gray!55,-{Stealth[length=12pt,width=14pt]}}]
 
   \def\R{3.0}
 
@@ -24,8 +23,4 @@
   \node[font=\itshape,text=gray!35!black] at (0,0.22) {discovery loop};
   \node[font=\small,text=gray!35!black] at (0,-0.3) {cost per lap $c$};
 
-  % outer loop: trajectories -> training -> stronger model
-  \draw[outer] (-122:\R+1.55) arc[start angle=-122, end angle=-238, radius=\R+1.55];
-  \node[font=\footnotesize\itshape,text=agentred,align=right,anchor=east] at (180:\R+1.65)
-       {research\\ trajectories\\ $\to$ training};
 \end{tikzpicture}

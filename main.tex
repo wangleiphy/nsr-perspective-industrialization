@@ -46,28 +46,28 @@
 % ---------------------------------------------------------------------
 \begin{abstract}
 \noindent
-An AI agent runs the same loop as the scientific method: propose, act,
-observe, verify, revise. This Perspective argues that the cost of closing
-that loop, the \emph{verification feedback cost}, decides how AI changes
-physics research. Theory, computation and experiment sit at increasing
-feedback costs. This explains why mathematics moved first and why laboratory
-physics follows. The same framework covers all methodological progress, by
-humans and by machines alike, and that progress comes in only two kinds.
-Speed-ups shorten existing loops. Examples include learned force fields and
-Hamiltonians, autonomous laboratories, and agents that calibrate and operate
-instruments. New
-computational algorithms and new experimental apparatus open new loops, because
-they supply verifiable signals that did not exist before. Once loops are cheap
-and standardized, physics research can be industrialized: it becomes parallel,
-standardized and measured by throughput. Its engine is a foundation model that
-can do science. An outer loop between science and these models, fed by research
-trajectories, decides who builds that engine. What remains for physicists is to define the loop: pose the
-problem, build the verifier, and understand the answer.
+An AI agent runs the same loop as the scientific method: propose, act, verify,
+revise. This Perspective argues that the cost of closing that loop, the
+\emph{verification feedback cost}, decides how AI changes physics research.
+Theory, computation and experiment sit at increasing feedback costs, which
+explains why mathematics moved first and why laboratory physics follows. The
+same picture covers all methodological progress, by humans and machines alike,
+and that progress comes in two kinds. Speed-ups shorten existing loops; examples
+are machine-learning force fields and Hamiltonians, autonomous laboratories, and
+agents that calibrate and operate instruments. New formalisms, algorithms and
+apparatus open new loops, because they supply verifiable signals that did not
+exist before. Once loops are cheap and standardized, physics research can be
+industrialized: it becomes parallel, standardized and measured by throughput.
+Its engine is a foundation model that can do science, and research trajectories
+fed back into such models decide who builds that engine. Physics differs from
+mathematics because its ultimate verifier is Nature, so it will be
+industrialized piecewise. What remains for physicists is to define the loop:
+pose the problem, build the verifier, and understand the answer.
 \end{abstract}
 
 \medskip
-\noindent\textbf{Keywords:} agentic AI; scientific discovery; verification;
-feedback; theory, computation and experiment
+\noindent\textbf{Keywords:} agentic AI; discovery loop; verification;
+industrialization of research; foundation models for science
 
 % =====================================================================
 \section*{The loop}
@@ -78,42 +78,42 @@ produced by ``on the order of 10{,}000 concurrent agents'' in about 88
 hours, together with a machine-checked formalization~\cite{OpenAI2026NS}. One
 AI model, posed about 4{,}000 problems, released roughly 720 mathematical
 manuscripts~\cite{OpenAIMath}. A proof of the Riemann hypothesis, found by a
-mathematician working with an AI model~\cite{Castelvecchi2026RH}, was released as a
-17-million-line Lean library. Within a day, the Lean and Mathlib communities
-certified both its statement and its proof~\cite{LeanRH2026}. In the laboratory, a language agent brought up
+mathematician working with an AI model~\cite{Castelvecchi2026RH}, was released
+as a 17-million-line Lean library. Within a day, the Lean and Mathlib
+communities certified both its statement and its proof~\cite{LeanRH2026}. In
+the laboratory, a language agent brought up
 108 of the 112 qubits of a superconducting processor in 4.7 hours, four to
-five times faster than human experts~\cite{Xu2026Vibe}. Not all of these claims
-have yet been independently checked. But what they share is not ``intelligence'' in the
-abstract. It is a loop, run many times.
+five times faster than human experts~\cite{Xu2026Vibe}. Not all of these
+claims have yet been independently checked. But what they share is not
+``intelligence'' in the abstract. It is a loop, run many times.
 
 \begin{figure}[t]
   \centering
-  \resizebox{0.62\textwidth}{!}{\input{fig_loop.tex}}
+  \resizebox{0.5\textwidth}{!}{\input{fig_loop.tex}}
   \caption{\textbf{The discovery loop.} An AI agent and the scientific method
   run the same loop. A foundation model, with frozen parameters, proposes; the
-  proposal is acted on and verified, by a proof checker, a simulation or Nature;
-  the verdict revises the model's context, and the loop repeats. Progress is set
-  by the cost per lap. In an outer loop (dashed), verified research trajectories
-  train stronger foundation models.}
+  proposal is acted on and verified by a proof checker, a simulation or Nature;
+  the verdict revises the model's context, and the loop repeats. The cost per
+  lap, $c$, sets the pace.}
   \label{fig:loop}
 \end{figure}
 
 An AI agent is a language model equipped with tools, memory and feedback
 (Fig.~\ref{fig:loop}). It reads its context, proposes an action, has a tool
-execute it, appends the result to its context, and repeats. The scientific method, stripped to its
-core, is the same loop: hypothesize, test, observe, compare, revise. That
+execute it, appends the result to its context, and repeats. The scientific
+method, stripped to its core, is the same loop: hypothesize, test, compare with
+expectation, revise. That
 agents and science now share this structure is not a loose analogy. It is the
 operating principle of a growing number of efforts to automate
 discovery~\cite{DiscoveryLoop}.
 
 In an agent, the parameters of the language model stay frozen. The search
-happens in an \emph{outer optimization loop}. Based on what the verifier
-returns, the loop rewrites the model's context: instructions, accumulated
+happens in the loop around it. Based on what the verifier returns, the loop
+rewrites the model's context: instructions, accumulated
 observations, distilled skills. The model only needs to be intelligent enough to
 propose sensible candidates, and the loop does the rest. ``Intelligent enough''
-is the crux, however. The model sets the ceiling of every loop, a point I return
-to below. Such loops range from a
-single agent editing a training script overnight~\cite{Karpathy2026Autoresearch}
+is the crux, however: the model sets the ceiling of every loop, a point I return
+to below. Such loops range from a single agent editing a training script overnight~\cite{Karpathy2026Autoresearch}
 to evolving populations of programs~\cite{Novikov2025AlphaEvolve} and thousands
 of agents working in concert~\cite{OpenAI2026NS}.
 
@@ -135,7 +135,7 @@ other is the cost of evaluating it.
 \begin{figure}[t]
   \centering
   \resizebox{0.95\textwidth}{!}{\input{fig_feedback.tex}}
-  \caption{\textbf{The discovery loop across theory, computation and
+  \caption{\textbf{Verification feedback cost across theory, computation and
   experiment.} The relevant axis is not intellectual depth but the cost, in
   time and money, of verifying a candidate answer. The number of loop
   iterations an agent can afford scales inversely with this cost, which is why
@@ -161,21 +161,21 @@ can try thousands of ideas in parallel, the cost and reliability of the
 verifier matter most. Mathematics has the cheapest and most trustworthy
 verifier, so it went first. Theoretical physics is close to mathematics in
 cost but far from it in trust. A physical derivation is correct only up to
-approximations, regimes of validity and agreement with nature, and none of
+approximations, regimes of validity and agreement with Nature, and none of
 these is visible to a proof checker.
 
 The three modes are best seen not as separate cultures but as \emph{nested
 loops} running at different clock speeds. A theory loop proposes mechanisms
 and checks consistency. A computation loop screens and refines them. An
-experimental loop grounds the survivors in nature. In Bayesian terms, the
-cheap inner loops supply the prior and the expensive outer loop supplies the
-likelihood. Autonomous laboratories make this nesting literal. There,
+experimental loop grounds the survivors in Nature. In Bayesian terms, the
+cheap inner loops supply the prior and the expensive experimental loop supplies
+the likelihood. Autonomous laboratories make this nesting literal. There,
 computation proposes, robots synthesize and measure, and the results return to
-the computation without a human in between. As Amdahl's law says for parallel programs, the throughput of the
-whole pipeline is set by its slowest verifier. And the reward that drives AI
+the computation without a human in between. As Amdahl's law says for parallel
+programs, the throughput of the whole pipeline is set by its slowest verifier. And the reward that drives AI
 is moving. Agents have mostly learned from human preferences, unit tests and
 proof checkers, which are rewards from the world of bits. Physics offers the
-most demanding reward of all: agreement with nature.
+most demanding reward of all: agreement with Nature.
 
 % =====================================================================
 \section*{One framework for methodological progress}
@@ -245,8 +245,7 @@ experiments and computational predictions in a continuous, self-driving
 cycle~\cite{Liang2025AMASE}. So far these laboratories have relied mostly on
 task-specific automation and optimizers. General-purpose agents now reach the
 instruments of physics directly, and they can plan, troubleshoot and interpret
-as well as execute. In the qubit example, expert calibration
-knowledge, mostly tacit, was distilled into reusable skills. These are
+as well as execute. In the qubit example, expert calibration knowledge, mostly tacit, was distilled into reusable skills. These are
 decision trees that package measurement commands together with
 \emph{quantitative acceptance criteria}. An agent then executed them across the
 chip, and the decision logic transferred to new devices~\cite{Xu2026Vibe}. The
@@ -295,8 +294,8 @@ importantly, a loop that proves what we already believe will not stop there.
 Today it confirms our textbooks. Tomorrow it will reach problems whose answers
 physicists do not know, including those at the heart of our own field.
 
-In computation, a speed-up that is large enough becomes a new loop. A learned
-potential that reaches length and time scales beyond the reach of direct
+In computation, a speed-up that is large enough becomes a new loop. A
+machine-learning force field that reaches length and time scales beyond the reach of direct
 first-principles simulation does more than make an old calculation cheaper. It
 turns a quantity that could not be computed at all into a reward that an agent
 can optimize. The same holds for any new algorithm that converges where others
@@ -328,8 +327,8 @@ becomes parallel: thousands of agents rather than one student. It becomes
 standardized, through skills, acceptance criteria, formal statements and
 benchmarks. And it is measured by throughput. Autonomous laboratories are the
 factories of this industry. They run standardized protocols on physical samples
-at a rate and consistency that no research group can match. Hundreds of manuscripts
-distilled from thousands of posed problems~\cite{OpenAIMath} are an early
+at a rate and consistency that no research group can match. Hundreds of
+manuscripts distilled from thousands of posed problems~\cite{OpenAIMath} are an early
 example. This is what I mean by the \emph{industrialization} of physics
 research. AI makes it possible but does not guarantee it. It arrives problem by
 problem, in the order set by Fig.~\ref{fig:feedback}, and every shortened or
@@ -337,7 +336,8 @@ newly opened loop extends its reach.
 
 \subsection*{The engine: foundation models for science}
 
-Every loop in this picture runs on a foundation model (Fig.~\ref{fig:loop}).
+Every loop in this picture runs on a foundation model, the box at the top of
+Fig.~\ref{fig:loop}.
 Verifiers, instruments and autonomous laboratories are the machinery of
 industrialized research. A model that can do science is its engine. The model
 sets the ceiling of every loop: a loop can only select among the candidates it
@@ -354,8 +354,8 @@ verifiers. Such \emph{research trajectories} are exactly the data from which
 agents learn. The qubit-calibration agent above, for example, was obtained by
 fine-tuning a language model on validated trajectories distilled from expert
 operators~\cite{Xu2026Vibe}. Physics research is therefore not only a consumer
-of AI capability but also a producer of it. This suggests an outer loop around
-all the loops discussed so far. Scientists supply real problems and verified
+of AI capability but also a producer of it. This suggests an \emph{outer loop}
+around all the loops discussed so far. Scientists supply real problems and verified
 trajectories. Model developers train on them. Stronger models return to the
 laboratory, where they generate harder problems and better trajectories.
 
@@ -410,16 +410,16 @@ runs on approximations that are rarely rigorous. They are not arbitrary,
 however. For much of condensed matter and chemistry, the equations are known
 and the verifier is the Schr\"odinger equation, solved accurately but slowly.
 Approximations then form a chain up the scales: many-body wavefunction
-methods, coupled-cluster theory, density functional theory, machine-learned
-potentials, coarse-grained models.
-Each rung is cheaper and less accurate than the one below, and it is checked
+methods, coupled-cluster theory, density functional theory, machine-learning
+force fields, coarse-grained models. Each rung is cheaper and less accurate than the one below, and it is checked
 against it. Industrializing such a chain means automating the checks between
 its rungs. The chain breaks where no rung can be trusted, as in strongly
 correlated systems. There, the step from a model to the real system is the
 substance of the research, and only Nature can arbitrate. Unlike mathematics,
 with its shared formal library, physics also has no common library of
-definitions, benchmarks and protocols to standardize these checks. As a result, correctness and understanding cannot be separated in physics
-the way they increasingly are in mathematics. Physical insight is part of the
+definitions, benchmarks and protocols to standardize these checks. As a
+result, correctness and understanding cannot be separated in physics the way
+they increasingly are in mathematics. Physical insight is part of the
 verifier: it is the judgement that tells a meaningful number from an artefact
 of an approximation or an exploited surrogate. Physics will therefore be
 industrialized piecewise. Loops that close inside computation, or through
@@ -443,9 +443,8 @@ to change, so that depth and understanding are not outweighed by volume.
 The second is understanding. A verified result is not an understood one.
 The Riemann proof was certified by machine within a day, yet mathematicians
 describe it as extremely complicated and expect it to take a long time to
-digest~\cite{Castelvecchi2026RH}. A result
-that no human can explain has not yet become part of
-science~\cite{Krenn2022Understanding}. Thinking can be outsourced;
+digest~\cite{Castelvecchi2026RH}. A result that no human can explain has not
+yet become part of science~\cite{Krenn2022Understanding}. Thinking can be outsourced;
 understanding cannot. The most valuable human skills in an industrialized
 science are those that define loops rather than run them. One is decomposing a
 hard problem into steps that can be verified. Another is designing new
@@ -465,8 +464,8 @@ go into verifiers, open benchmarks and instruments with programmable
 interfaces, not only into models. New algorithms and new apparatus should be
 valued for the verifiable signals they create, as well as for the results they
 produce. Autonomous laboratories and large experimental facilities should be
-designed for agentic access and short turnaround. Research trajectories should be treated as a scientific
-resource and fed back into the models that science relies on. Evaluation should
+designed for agentic access and short turnaround. Research trajectories should
+be treated as a scientific resource and fed back into the models that science relies on. Evaluation should
 reward depth and understanding rather than volume. Most urgently, education must
 change. Students who let agents carry them through a problem without
 understanding it gain neither the result nor the skill. The next generation must
@@ -475,7 +474,7 @@ learn to define loops: to decompose, to verify and to interpret.
 The first wave of agentic AI has lived in the world of bits, and that is why
 mathematics moved first. The next wave will be decided by how fast loops can
 be closed through atoms, qubits and photons. Reducing the cost of feedback
-from nature, and finding new ways to obtain it, has always been the business of
+from Nature, and finding new ways to obtain it, has always been the business of
 physicists. The industrialization of physics research will not make physicists
 obsolete. It will make it clear which parts of our work were the loop, and which
 were the reason for running it.

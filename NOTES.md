@@ -113,3 +113,12 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
   (Foundation model: propose → Act → Verification: proof checker / simulation / Nature → Context: revise),
   "discovery loop / cost per lap c" in the centre, and a dashed outer arc (research trajectories → training).
   No icons. Shorter caption; the figure is set at 0.62 textwidth.
+
+## v0.15 (2026-11-22): polish for consistency
+- Fig. 1: the outer-loop arc and its label were removed, the circle arrows thickened, and the figure set at 0.5 textwidth.
+- Consistent loop vocabulary: propose → act → verify → revise (abstract, caption, text, figure).
+- "Outer loop" is now used only for science ↔ foundation models. The agent's own search is "the loop around it", and the
+  nested-loops paragraph says "experimental loop".
+- "Nature" is capitalized throughout. "Machine-learning force fields" is used throughout.
+- Fig. 2 caption retitled "Verification feedback cost across theory, computation and experiment" (no clash with Fig. 1).
+- Abstract rewritten. It now also mentions the engine and the physics-vs-mathematics point. Keywords updated.
