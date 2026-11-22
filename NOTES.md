@@ -93,3 +93,17 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
 - The poem's other items were NOT included. Matrix multiplication ω ≤ 9/4 and spontaneous magnetization of the 3D
   quantum Heisenberg ferromagnet were found only via secondary sources and could not be verified.
 - Now under git; local .bak_* snapshots are git-ignored.
+
+## v0.13 (2026-11-22): engine + loop figure
+- New Fig. 1 (fig_loop.tex): the discovery loop, an original TikZ design informed by hidden slides 11/13/179/181
+  (agent loop, scientific method, agentic-loop pseudocode, qubit calibration loop). It shows a frozen foundation model at
+  the centre; the stations Propose → Act → Observe → Verify → Revise; the feedback environment (proof checker / simulation
+  / Nature with cost per lap); and the dashed outer loop (verified trajectories → training → stronger models).
+  The feedback-cost figure is now Fig. 2.
+- "The outer loop" section was merged into Industrialization as the subsection "The engine: foundation models for
+  science". It opens with: the model sets the ceiling of every loop, there is a capability threshold
+  (Wainrib et al.), and whoever has the best science models sets the throughput.
+- Wording on domestic models sharpened: they "currently trail the frontier on research-level tasks", and their
+  developers "have so far not made fundamental science a primary target".
+- Industrialization now has three subsections: The engine; Physics is not mathematics; New bottlenecks.
+- The loop section flags that "intelligent enough" is the crux; the abstract names the engine.
