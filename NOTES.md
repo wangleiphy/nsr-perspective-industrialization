@@ -122,3 +122,14 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
 - "Nature" is capitalized throughout. "Machine-learning force fields" is used throughout.
 - Fig. 2 caption retitled "Verification feedback cost across theory, computation and experiment" (no clash with Fig. 1).
 - Abstract rewritten. It now also mentions the engine and the physics-vs-mathematics point. Keywords updated.
+
+## v0.16 (2026-11-22)
+- Fig. 1: "Context / revise" became "Reflect / update skills, memory". The loop now reads propose → act → verify → reflect
+  (abstract and caption updated).
+- Fig. 2: the N~B/c wedge and its label were removed; the caption was updated.
+- Equations: there are no displayed equations now. The rate-sum became a sentence. The inverse-design free-energy
+  objective is described in words. Only inline N~B/c remains in the loop section.
+- New citations: Zhong et al. npj Comput. Mater. 9, 182 (2023) (HamGNN; arXiv:2210.16190, Oct 2022), the earliest
+  electronic-Hamiltonian paper from Hongjun Xiang's group, cited next to DeepH (Li et al. 2022; arXiv Apr 2021), the earliest from Yong Xu's group.
+  Alpöge's announcement note http://alpo.ge/remark.pdf (untitled, 20 Nov 2026) is cited for RH.
+- Removed duplicated month fields in web refs that already carry a full date in note. → 26 refs.

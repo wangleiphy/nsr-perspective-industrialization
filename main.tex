@@ -47,7 +47,7 @@
 \begin{abstract}
 \noindent
 An AI agent runs the same loop as the scientific method: propose, act, verify,
-revise. This Perspective argues that the cost of closing that loop, the
+reflect. This Perspective argues that the cost of closing that loop, the
 \emph{verification feedback cost}, decides how AI changes physics research.
 Theory, computation and experiment sit at increasing feedback costs, which
 explains why mathematics moved first and why laboratory physics follows. The
@@ -78,7 +78,7 @@ produced by ``on the order of 10{,}000 concurrent agents'' in about 88
 hours, together with a machine-checked formalization~\cite{OpenAI2026NS}. One
 AI model, posed about 4{,}000 problems, released roughly 720 mathematical
 manuscripts~\cite{OpenAIMath}. A proof of the Riemann hypothesis, found by a
-mathematician working with an AI model~\cite{Castelvecchi2026RH}, was released
+mathematician working with an AI model~\cite{Alpoge2026Remark,Castelvecchi2026RH}, was released
 as a 17-million-line Lean library. Within a day, the Lean and Mathlib
 communities certified both its statement and its proof~\cite{LeanRH2026}. In
 the laboratory, a language agent brought up
@@ -93,7 +93,8 @@ claims have yet been independently checked. But what they share is not
   \caption{\textbf{The discovery loop.} An AI agent and the scientific method
   run the same loop. A foundation model, with frozen parameters, proposes; the
   proposal is acted on and verified by a proof checker, a simulation or Nature;
-  the verdict revises the model's context, and the loop repeats. The cost per
+  reflecting on the verdict updates the model's skills and memory, and the
+  loop repeats. The cost per
   lap, $c$, sets the pace.}
   \label{fig:loop}
 \end{figure}
@@ -139,9 +140,8 @@ other is the cost of evaluating it.
   experiment.} The relevant axis is not intellectual depth but the cost, in
   time and money, of verifying a candidate answer. The number of loop
   iterations an agent can afford scales inversely with this cost, which is why
-  mathematics moved first. The wedge indicates the affordable number of
-  iterations, $N\sim B/c$, for a budget $B$. Methodological progress acts on
-  this picture in two ways. Speed-ups shorten existing loops, and new
+  mathematics moved first. Methodological progress acts on this picture in
+  two ways. Speed-ups shorten existing loops, and new
   formalisms, algorithms and apparatus open new loops by supplying new
   verifiable signals. Icons from the author's slides.}
   \label{fig:feedback}
@@ -185,14 +185,9 @@ of physics. Every new algorithm, faster code or better instrument does one of
 two things. It may \emph{shorten an existing loop}, by lowering the cost $c$ of
 a verification that was already possible. Or it may \emph{open a new loop}, by
 providing a verifiable signal that did not exist before. Schematically, the
-rate of discovery behaves as
-\begin{equation}
-  \text{rate} \;\sim\; \sum_{v} \frac{B_v}{c_v},
-  \label{eq:rate}
-\end{equation}
-where the sum runs over the available verifiers $v$, each with its budget
-$B_v$ and cost $c_v$. Speed-ups reduce the $c_v$, and new developments add
-terms to the sum. Both levers act on theory, computation and experiment alike
+rate of discovery is a sum over the available verifiers, each contributing its
+budget divided by its cost per lap. Speed-ups reduce the costs; new
+developments add terms to the sum. Both levers act on theory, computation and experiment alike
 (Fig.~\ref{fig:feedback}). Both are now pulled by AI as well as by humans.
 
 Developing methods is itself a loop, and often a fast one. When the objective
@@ -221,21 +216,15 @@ first-principles energies and forces, and then evaluate new configurations at
 a tiny fraction of the cost~\cite{Zhang2018DeePMD}. They have grown into
 foundation models covering most of the periodic table~\cite{Batatia2023MACEMP}.
 Deep-learning Hamiltonians go one level deeper: they predict the electronic
-Hamiltonian directly and bypass the self-consistent cycle~\cite{Li2022DeepH}.
+Hamiltonian directly and bypass the self-consistent
+cycle~\cite{Li2022DeepH,Zhong2023HamGNN}.
 For an agent, these models are \emph{reward functions}, not only faster
 simulators. Consider the design of a material with prescribed properties. A
-generative model of crystal structures $A$, pretrained on known materials,
-serves as a prior $p(A)$. It can then be fine-tuned with reinforcement learning
-against rewards $r(A)$ computed by a universal force field. The objective,
-\begin{equation}
-  \mathcal{L} = \mathbb{E}_{A\sim q}\big[-r(A)\big] + \tau\,
-  \mathrm{KL}\big(q\,\|\,p\big),
-  \label{eq:free}
-\end{equation}
-is a variational free energy, with the reward as energy and the prior as
-entropy. It is the same objective used to post-train language models. Its
-minimizer, $q^\ast(A)\propto p(A)\,e^{r(A)/\tau}$, is Bayes' rule for inverse
-design.
+generative model of crystal structures, pretrained on known materials, serves
+as a prior. Reinforcement learning against rewards computed by a universal force
+field then tilts it toward the target. This is the same recipe used to
+post-train language models. Formally, it minimizes a variational free energy,
+with the reward playing the role of energy and the prior that of entropy.
 
 In experiment, the cost is dominated by matter: samples, instruments and human
 hands. Autonomous laboratories attack this cost head-on. Robots prepare and
