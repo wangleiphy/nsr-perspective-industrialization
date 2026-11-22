@@ -1,0 +1,40 @@
+% Figure 1: verification feedback cost across theory, computation and experiment.
+% Icons are the original artwork from the "Physics at the Dawn of AGI" slides (figures/icon_*.png);
+% the axis is redrawn in the same style, and the caption text is folded into the figure.
+\begin{tikzpicture}[x=1cm,y=1cm,
+    lab/.style={font=\large\bfseries},
+    fb/.style={font=\footnotesize,align=center,text width=3.6cm},
+    tick/.style={font=\small\bfseries\sffamily,text=expcol},
+    push/.style={-{Stealth[length=8pt,width=8pt]},line width=2.2pt,draw=gray!55},
+    pushlab/.style={font=\footnotesize\itshape,text=gray!30!black}]
+
+  % ---------------- icons (original artwork) ----------------
+  \node at (2,6.25)  {\includegraphics[width=2.9cm]{figures/icon_theory.png}};
+  \node at (6,6.25)  {\includegraphics[width=2.9cm]{figures/icon_computation.png}};
+  \node at (10,6.25) {\includegraphics[width=2.9cm]{figures/icon_experiment.png}};
+
+  % ---------------- labels + what one feedback cycle is ----------------
+  \node[lab,text=theorycol!85!black] at (2,4.45)  {Theory};
+  \node[lab,text=compcol!85!black]   at (6,4.45)  {Computation};
+  \node[lab,text=expcol]             at (10,4.45) {Experiment};
+  \node[fb] at (2,3.75)  {symbolic check,\\ formal proof};
+  \node[fb] at (6,3.75)  {converged simulation\\ (DFT, QMC, MD)};
+  \node[fb] at (10,3.75) {sample, cool-down,\\ measurement};
+
+  % ---------------- the cost axis ----------------
+  \shade[left color=theorycol,right color=compcol] (-0.1,2.78) rectangle (6.0,3.02);
+  \shade[left color=compcol,right color=expcol]    (6.0,2.78) rectangle (12.4,3.02);
+  \fill[expcol] (12.35,2.55) -- (13.05,2.9) -- (12.35,3.25) -- cycle;
+  \foreach \x/\t/\d/\c in {0/MINUTES/\$/theorycol, 4/HOURS/\$\$/compcol!55!theorycol,
+                           8/DAYS/\$\$\$/compcol, 12/WEEKS/\$\$\$\$/expcol}{
+    \draw[fill=white,draw=\c,line width=1.6pt] (\x,2.9) circle (0.17);
+    \node[tick] at (\x,2.35) {\t};
+    \node[font=\small\bfseries,text=\c] at (\x,1.92) {\d};
+  }
+  \node[font=\normalsize] at (6.0,1.35) {verification feedback cost per loop};
+
+  % ---------------- affordable loop iterations: N ~ B/c ----------------
+  \shade[left color=theorycol!80,right color=expcol!80]
+        (0,0.75) -- (12.3,0.53) -- (12.3,0.47) -- (0,0.25) -- cycle;
+  \node[font=\footnotesize,anchor=west] at (12.45,0.5) {$N\sim B/c$};
+\end{tikzpicture}

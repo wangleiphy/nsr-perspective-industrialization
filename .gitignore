@@ -1,0 +1,13 @@
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+build.log
+# local snapshots (history is now in git)
+*.bak_*
+.DS_Store

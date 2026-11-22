@@ -1,0 +1,95 @@
+# NSR Perspective — "The industrialization of physics research"
+
+Draft v0.1, 2026-11-22. Build: `latexmk -pdf main.tex`.
+Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig. 2).
+
+## Source material
+- Talk slides: https://wangleiphy.github.io/talks/AGI-Physics.pdf (24 visible slides)
+- Keynote including hidden slides: `~/Library/Mobile Documents/com~apple~Keynote/Documents/AGI-Physics.key`
+  - Slide 14: feedback-cost axis → Fig. 1
+  - Slide 24: surfing vs. climbing → Fig. 2
+  - Hidden slides 11–13: the loop (Agent / Science / Discovery; discoveryloop.com; agentic loop vs. scientific loop)
+  - Hidden slide 12: "Hints for agentic research" → the "What remains scarce" bullets
+  - Hidden slides 183–184: AIMS, Qumus, and autonomous transport / synthesis / RHEED / NV / SPM papers
+
+## Verification status
+- All arXiv entries were checked against their arXiv abstract pages: title, authors, date.
+- All DOIs were checked against Crossref.
+- Web sources were read directly: OpenAI Navier–Stokes post, The Batch on the dispute, openai/math README,
+  Nature news on RH (Castelvecchi, 20 Nov 2026), Vakil's blog, QuEra blog, OpenAI/MIT qubit post,
+  discoveryloop.com, and J.-G. Liu's blog.
+
+## Please check
+1. **openai/math count.** The README now says 721 manuscripts; slide 24 says 722. The text says "roughly 720".
+2. **Riemann hypothesis.** The news is two days old and unverified. The text only says "announced" / "claimed".
+   Update before submission.
+3. **Surfing / climbing.** The terms are yours (slide 24). Liu's blog has the landscape figure and the
+   "gold-panning" metaphor but not these words. The caption credits him for the landscape picture only.
+4. **v0.4 restructure.** Sections: The loop → Feedback cost (Fig. 1) → Surfing and climbing (Fig. 2) →
+   Climbing hard problems → Climbing with new computational approaches → Climbing with new experimental probes → Outlook (v0.5: sections 4–6 framed as climbing).
+   "What remains scarce" was merged into the other sections. There are no self-citations.
+   The pre-restructure version is in main.tex.bak_20261122_161750.
+5. **Dropped citations.** About 30 citations were dropped (e.g. QuEra, OpenAI/MIT qubits, Qumus, transport, SPM,
+   ML-Hamiltonian follow-ups, Dharna). They remain in refs.bib if you want any back.
+6. **Placeholders.** Affiliation, e-mail, funding, and conflict-of-interest statement are marked with `\todo`.
+7. **NSR length and reference limits.** Not verified. The current main text is about 3,100 words, with 2 figures and 19 references. Trim if the journal's Perspective limits are tighter.
+
+## v0.6 (2026-11-22): folded in ../2026API建议/suggestion.md
+- New section "The outer loop: science and the models", placed before Outlook. It covers research trajectories as
+  training data, the dependence on foreign foundation models, the argument that doing science is how domestic
+  models catch up (and that waiting to catch up first gets the causality backwards), and a call to collect research
+  trajectories systematically, coordinated by funding agencies, with consent, provenance and credit.
+- It cites only refs already in the list (Vibe Calibration's fine-tuning on validated trajectories; Navier–Stokes multi-agent).
+- The personal letters at the bottom of suggestion.md were deliberately NOT used.
+- Tone was softened for a journal: no "卡脖子"/"令人痛心", and no claim that domestic vendors lack interest in science.
+
+## v0.7 (2026-11-22)
+- Acknowledgements: the thank-you sentence was removed; only the `\todo` remains.
+- Fig. 1 now uses the original slide icons (figures/icon_{theory,computation,experiment}.png, extracted from slide 10 of
+  AGI-Physics.pdf with transparency, downscaled to 600 px). The axis is redrawn in TikZ in the same style.
+  Caption content moved into the figure: what one feedback cycle is per mode, the N~B/c wedge, and the two leftward pushes.
+  The caption is now shorter and ends with "Icons from the author's slides."
+
+## v0.8 (2026-11-22): loop framework, surfing/climbing removed
+- Structure: The loop → Feedback cost (Fig. 1) → One framework for methodological progress (rate ~ Σ_v B_v/c_v) →
+  Shortening the loop (math at scale; MLFF/DeepH as reward functions, Eq. 3; agents at instruments; reward-hacking caveat)
+  → Opening new loops (formalization; large speed-ups and new algorithms as new rewards; new apparatus/AIMS;
+  measurement vs inference) → Industrialization (evaluation and understanding bottlenecks) → The outer loop → Outlook.
+- Algorithm development by AI (AlphaEvolve, autoresearch) is treated as a fast loop that produces tools for other loops.
+- Fig. 2 (surfing/climbing) was removed; fig_surf.tex is kept on disk but no longer input. Fig. 1 gained two rows:
+  "shorten existing loops (lower c)" and "open new loops (new verifiable signals)".
+- Note: item 3 above (surfing/climbing attribution) no longer applies.
+- Still 19 references; about 2,900 words; 8 pages.
+
+## v0.9 (2026-11-22)
+- Fig. 1 decluttered: the wedge label, the arrow rows and the new-loops row were removed; the caption now explains the
+  wedge (N~B/c) and both levers.
+- The token-space equation was removed. The loop section now just says: frozen LLM parameters, with an outer optimization
+  loop rewriting the context (examples: autoresearch, AlphaEvolve, 10^4-agent Navier–Stokes).
+- Autonomous laboratories now appear in context: abstract; nested loops ("make this nesting literal"); shortening
+  the experimental loop (Burger 2020, A-Lab, AMASE closed experiment–theory cycle); industrialization ("factories");
+  Outlook (design for agentic access). Burger2020Robot and Liang2025AMASE were re-added → 21 references.
+
+## v0.10 (2026-11-22)
+- RH status updated: the 21 Nov 2026 Lean/Mathlib joint statement certifies the statement and the proof
+  (17M-line Lean library). New ref LeanRH2026. "Claimed" wording removed.
+- New math-vs-physics paragraph in Industrialization. Physics' verifier is Nature (expensive, noisy, scales with hardware);
+  uncontrolled approximations; no shared library; physical insight is part of the verifier; physics will be industrialized
+  piecewise; math becomes more experimental while physics must acquire machine-checkable verifiers.
+- Sourced from the 赛先生 interview (https://mp.weixin.qq.com/s/iZUP4HJoeV1ipCTwlg1ZdA), but deliberately not cited
+  or named, per the user's instruction.
+
+## v0.11 (2026-11-22)
+- In the math-vs-physics paragraph, "uncontrolled approximations" became a chain of verifiers: Schrödinger equation
+  → CCSD(T) → DFT → MLIPs → coarse-grained models, each cheaper and less accurate and checked against the rung below.
+  Industrializing means automating the checks between rungs. The chain breaks for strong correlation, where only Nature arbitrates.
+- The idea follows a post by Tim Duignan (X, Nov 2026, shared as a screenshot); not cited. Add a citation if desired.
+
+## v0.12 (2026-11-22)
+- Approximation chain now starts with many-body wavefunction methods (before coupled-cluster theory).
+- New "exact results" paragraph in "Opening new loops", reflecting the poem's attitude ("we already knew" is a
+  misreading). It covers the AI-produced Haldane-gap proof (verified and formalized: Lu, arXiv:2611.11049) and the 2D area
+  law (Lean formalization: AxiomMath/AreaLaw2D, openai/math family 265). Two new refs → 24.
+- The poem's other items were NOT included. Matrix multiplication ω ≤ 9/4 and spontaneous magnetization of the 3D
+  quantum Heisenberg ferromagnet were found only via secondary sources and could not be verified.
+- Now under git; local .bak_* snapshots are git-ignored.
