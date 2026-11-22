@@ -46,8 +46,10 @@
 % ---------------------------------------------------------------------
 \begin{abstract}
 \noindent
-An AI agent runs the same loop as the scientific method: propose, act, verify,
-reflect. This Perspective argues that the cost of closing that loop, the
+Recent progress in mathematics rests on two ingredients: foundation models
+capable of research-level reasoning, and the agentic loop that puts them to
+work. The agentic loop is the scientific loop: propose, act, verify, reflect.
+This Perspective argues that the cost of closing that loop, the
 \emph{verification feedback cost}, decides how AI changes physics research.
 Theory, computation and experiment sit at increasing feedback costs, which
 explains why mathematics moved first and why laboratory physics follows. The
@@ -84,14 +86,15 @@ communities certified both its statement and its proof~\cite{LeanRH2026}. In
 the laboratory, a language agent brought up
 108 of the 112 qubits of a superconducting processor in 4.7 hours, four to
 five times faster than human experts~\cite{Xu2026Vibe}. Not all of these
-claims have yet been independently checked. But what they share is not
-``intelligence'' in the abstract. It is a loop, run many times.
+claims have yet been independently checked. What drove them, however, is not
+``intelligence'' in the abstract. It is two ingredients working together: a
+foundation model capable enough to propose research-level ideas, and an
+agentic loop that turns those proposals into verified results, run many times.
 
 \begin{figure}[t]
   \centering
   \resizebox{0.5\textwidth}{!}{\input{fig_loop.tex}}
-  \caption{\textbf{The discovery loop.} An AI agent and the scientific method
-  run the same loop. A foundation model, with frozen parameters, proposes; the
+  \caption{\textbf{The agentic loop is the scientific loop.} A foundation model, with frozen parameters, proposes; the
   proposal is acted on and verified by a proof checker, a simulation or Nature;
   reflecting on the verdict updates the model's skills and memory, and the
   loop repeats. The cost per
@@ -99,24 +102,29 @@ claims have yet been independently checked. But what they share is not
   \label{fig:loop}
 \end{figure}
 
-An AI agent is a language model equipped with tools, memory and feedback
-(Fig.~\ref{fig:loop}). It reads its context, proposes an action, has a tool
-execute it, appends the result to its context, and repeats. The scientific
-method, stripped to its core, is the same loop: hypothesize, test, compare with
-expectation, revise. That
-agents and science now share this structure is not a loose analogy. It is the
-operating principle of a growing number of efforts to automate
-discovery~\cite{DiscoveryLoop}.
+The agentic loop \emph{is} the scientific loop (Fig.~\ref{fig:loop}). An
+agent is a language model equipped with tools, memory and feedback. It proposes,
+has a tool act on the proposal, checks the outcome, reflects on it and proposes
+again. Each step is a step of the scientific method under another name.
+Proposing is hypothesizing. Acting is computing or experimenting. Verifying is
+comparing with expectation. Reflecting is revising one's understanding. This is
+not an analogy. When the tool is a proof assistant, a simulation code or an
+instrument, an agent running its loop is doing science, and the loop it closes
+is a discovery loop~\cite{DiscoveryLoop}.
 
-In an agent, the parameters of the language model stay frozen. The search
-happens in the loop around it. Based on what the verifier returns, the loop
+The two ingredients play distinct roles. In an agent, the parameters of the
+language model stay frozen, and the search happens in the loop around it. Based on what the verifier returns, the loop
 rewrites the model's context: instructions, accumulated
 observations, distilled skills. The model only needs to be intelligent enough to
 propose sensible candidates, and the loop does the rest. ``Intelligent enough''
 is the crux, however: the model sets the ceiling of every loop, a point I return
-to below. Such loops range from a single agent editing a training script overnight~\cite{Karpathy2026Autoresearch}
-to evolving populations of programs~\cite{Novikov2025AlphaEvolve} and thousands
-of agents working in concert~\cite{OpenAI2026NS}.
+to below. Such loops range from a single agent editing a training script
+overnight~\cite{Karpathy2026Autoresearch} to evolving populations of
+programs~\cite{Novikov2025AlphaEvolve} and the thousands of agents that worked
+in concert on Navier--Stokes~\cite{OpenAI2026NS}. Mathematics moved first
+because there both ingredients are at their strongest: frontier models are
+trained heavily on mathematical reasoning, and a proof checker closes the loop
+cheaply and with certainty.
 
 However the loop is organized, progress is limited by how often it can be
 closed. If a budget $B$ buys evaluations of the objective at unit cost $c$, the

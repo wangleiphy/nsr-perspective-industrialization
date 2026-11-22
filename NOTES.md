@@ -133,3 +133,11 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
   electronic-Hamiltonian paper from Hongjun Xiang's group, cited next to DeepH (Li et al. 2022; arXiv Apr 2021), the earliest from Yong Xu's group.
   Alpöge's announcement note http://alpo.ge/remark.pdf (untitled, 20 Nov 2026) is cited for RH.
 - Removed duplicated month fields in web refs that already carry a full date in note. → 26 refs.
+
+## v0.17 (2026-11-23)
+- The opening now argues: progress in mathematics = two ingredients (a capable foundation model + the agentic loop);
+  the agentic loop IS the scientific loop, mapped station by station (propose = hypothesize, act = compute/experiment,
+  verify = compare with expectation, reflect = revise understanding), "not an analogy".
+- Abstract opening and Fig. 1 caption title ("The agentic loop is the scientific loop") were changed to match.
+- Added one sentence on why mathematics moved first: both ingredients are strongest there. The claim that frontier
+  models are trained heavily on mathematical reasoning is uncited.
