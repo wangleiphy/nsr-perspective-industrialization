@@ -141,3 +141,8 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
 - Abstract opening and Fig. 1 caption title ("The agentic loop is the scientific loop") were changed to match.
 - Added one sentence on why mathematics moved first: both ingredients are strongest there. The claim that frontier
   models are trained heavily on mathematical reasoning is uncited.
+
+## v0.18 (2026-11-26)
+- Added a "Key points" box after the keywords: (1) the loop: the agentic loop is the scientific loop;
+  (2) verification feedback cost: it decides how fast AI transforms a field; physics, too, can be
+  industrialized by relentlessly driving this cost down. The body text is unchanged.
