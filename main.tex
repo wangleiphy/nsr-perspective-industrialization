@@ -35,10 +35,10 @@
 
 \title{\textbf{The industrialization of physics research}\\[4pt]
 \large Feedback cost and the discovery loop}
-\author{Lei Wang\\[2pt]
-\small Institute of Physics, Chinese Academy of Sciences, Beijing, China \todo{full affiliation}\\
-\small \todo{corresponding e-mail}}
-\date{}
+%\author{Lei Wang\\[2pt]
+%\small Institute of Physics, Chinese Academy of Sciences, Beijing, China \todo{full affiliation}\\
+%\small \todo{corresponding e-mail}}
+%\date{}
 
 \begin{document}
 \maketitle
@@ -51,8 +51,9 @@ capable of research-level reasoning, and the agentic loop that puts them to
 work. The agentic loop is the scientific loop: propose, act, verify, reflect.
 This Perspective argues that the cost of closing that loop, the
 \emph{verification feedback cost}, decides how AI changes physics research.
-Theory, computation and experiment sit at increasing feedback costs, which
-explains why mathematics moved first and why laboratory physics follows. The
+Checking an answer takes minutes in theory, hours to days in computation and
+days to weeks in experiment. This ordering explains why mathematics moved
+first and why laboratory physics follows. The
 same picture covers all methodological progress, by humans and machines alike,
 and that progress comes in two kinds. Speed-ups shorten existing loops; examples
 are machine-learning force fields and Hamiltonians, autonomous laboratories, and
@@ -60,8 +61,10 @@ agents that calibrate and operate instruments. New formalisms, algorithms and
 apparatus open new loops, because they supply verifiable signals that did not
 exist before. Once loops are cheap and standardized, physics research can be
 industrialized: it becomes parallel, standardized and measured by throughput.
-Its engine is a foundation model that can do science, and research trajectories
-fed back into such models decide who builds that engine. Physics differs from
+The engine of this industry is a foundation model that can do science. Such
+models learn from research trajectories, the records that every loop leaves
+behind, so a research community that collects its own trajectories can help
+build the engine instead of only using it. Physics differs from
 mathematics because its ultimate verifier is Nature, so it will be
 industrialized piecewise. What remains for physicists is to define the loop:
 pose the problem, build the verifier, and understand the answer.
@@ -104,29 +107,34 @@ agentic loop that turns those proposals into verified results, run many times.
 \begin{figure}[t]
   \centering
   \resizebox{0.5\textwidth}{!}{\input{fig_loop.tex}}
-  \caption{\textbf{The agentic loop is the scientific loop.} A foundation model, with frozen parameters, proposes; the
-  proposal is acted on and verified by a proof checker, a simulation or Nature;
-  reflecting on the verdict updates the model's skills and memory, and the
-  loop repeats. The cost per
-  lap, $c$, sets the pace.}
+  \caption{\textbf{The agentic loop is the scientific loop.} A foundation
+  model proposes a candidate. A tool acts on it by computing or measuring, and
+  a verifier (a proof checker, a simulation or Nature) judges the outcome.
+  Reflecting on the verdict, the agent updates its notes and reusable skills,
+  and the loop repeats. The model itself is not retrained along the way. The
+  cost per lap, $c$, sets the pace.}
   \label{fig:loop}
 \end{figure}
 
 The agentic loop \emph{is} the scientific loop (Fig.~\ref{fig:loop}). An
 agent is a language model equipped with tools, memory and feedback. It proposes,
 has a tool act on the proposal, checks the outcome, reflects on it and proposes
-again. Each step is a step of the scientific method under another name.
+again. Each step of this loop is a familiar step of the scientific method.
 Proposing is hypothesizing. Acting is computing or experimenting. Verifying is
 comparing with expectation. Reflecting is revising one's understanding. This is
 not an analogy. When the tool is a proof assistant, a simulation code or an
 instrument, an agent running its loop is doing science, and the loop it closes
 is a discovery loop~\cite{DiscoveryLoop}.
 
-The two ingredients play distinct roles. In an agent, the parameters of the
-language model stay frozen, and the search happens in the loop around it. Based on what the verifier returns, the loop
-rewrites the model's context: instructions, accumulated
-observations, distilled skills. The model only needs to be intelligent enough to
-propose sensible candidates, and the loop does the rest. ``Intelligent enough''
+The two ingredients play distinct roles. The loop does not retrain the model:
+the billions of parameters fixed during training stay the same from one lap to
+the next. What changes is the text the model reads before each proposal, called
+its context. After every verdict the loop adds to this context, much as a
+researcher keeps a lab notebook. It records the instructions, the observations
+so far and the lessons learned, condensed into reusable skills. The learning
+therefore happens in the loop, not inside the model. The model only needs to
+be intelligent enough to propose sensible candidates, and the loop does the
+rest. ``Intelligent enough''
 is the crux, however: the model sets the ceiling of every loop, a point I return
 to below. Such loops range from a single agent editing a training script
 overnight~\cite{Karpathy2026Autoresearch} to evolving populations of
@@ -137,16 +145,18 @@ trained heavily on mathematical reasoning, and a proof checker closes the loop
 cheaply and with certainty.
 
 However the loop is organized, progress is limited by how often it can be
-closed. If a budget $B$ buys evaluations of the objective at unit cost $c$, the
-search gets $N\sim B/c$ rounds of feedback. Generating a candidate has become
-almost free, so $c$ is dominated by \emph{verification}. Cognition becomes
-abundant, and trustworthy evidence becomes the scarce resource. This shift has
+closed. Suppose a budget $B$ is spent on checking candidates, at a cost $c$
+per check. The search then gets about $N\sim B/c$ rounds of feedback.
+Generating a candidate has become almost free, so $c$ is dominated by
+\emph{verification}. Ideas become cheap, and trustworthy evidence becomes the
+scarce resource. This shift has
 been called a ``scarcity inversion''~\cite{DeBardeleben2026Scarce}. Feedback
 must also be real: agents that update on experimental outcomes outperform
 those that do not, and the advantage disappears when the outcomes are randomly
-shuffled~\cite{Wainrib2026Lab}. Two quantities therefore matter most. One is
-the objective, and choosing it remains the central scientific act. The
-other is the cost of evaluating it.
+shuffled~\cite{Wainrib2026Lab}. Two things therefore matter most. One is the
+objective, what the loop is asked to achieve, and choosing it remains the
+central scientific act. The other is the cost of checking whether a candidate
+achieves it.
 
 % =====================================================================
 \section*{Feedback cost: theory, computation and experiment}
@@ -190,9 +200,10 @@ cheap inner loops supply the prior and the expensive experimental loop supplies
 the likelihood. Autonomous laboratories make this nesting literal. There,
 computation proposes, robots synthesize and measure, and the results return to
 the computation without a human in between. As Amdahl's law says for parallel
-programs, the throughput of the whole pipeline is set by its slowest verifier. And the reward that drives AI
-is moving. Agents have mostly learned from human preferences, unit tests and
-proof checkers, which are rewards from the world of bits. Physics offers the
+programs, the throughput of the whole pipeline is set by its slowest verifier.
+The reward, the signal that tells an AI system whether it did well, is also
+changing. Agents have mostly learned from human preferences, unit tests and
+proof checkers, all of which live in the world of bits. Physics offers the
 most demanding reward of all: agreement with Nature.
 
 % =====================================================================
@@ -228,20 +239,21 @@ human-written proof of the generalized Riemann hypothesis was also posted.
 Within hours, readers working with AI models had flagged problems in
 it~\cite{Vakil2026GRH}.
 
-In computation, the key idea is to \emph{amortize} an expensive verifier into
-a learned, cheap one. Machine-learning force fields are trained once on
+In computation, the key idea is to \emph{amortize} an expensive verifier: pay
+once to train a cheap learned model that imitates it, then use that model many
+times. Machine-learning force fields are trained once on
 first-principles energies and forces, and then evaluate new configurations at
 a tiny fraction of the cost~\cite{Zhang2018DeePMD}. They have grown into
 foundation models covering most of the periodic table~\cite{Batatia2023MACEMP}.
 Deep-learning Hamiltonians go one level deeper: they predict the electronic
 Hamiltonian directly and bypass the self-consistent
 cycle~\cite{Li2022DeepH,Zhong2023HamGNN}.
-For an agent, these models are \emph{reward functions}, not only faster
-simulators. Consider the design of a material with prescribed properties. A
+For an agent, these models are more than faster simulators. They are
+\emph{reward functions} that score how good a candidate is. Consider the design of a material with prescribed properties. A
 generative model of crystal structures, pretrained on known materials, serves
 as a prior. Reinforcement learning against rewards computed by a universal force
-field then tilts it toward the target. This is the same recipe used to
-post-train language models. Formally, it minimizes a variational free energy,
+field then tilts it toward the target. This is the same recipe used to refine
+language models after pretraining. Formally, it minimizes a variational free energy,
 with the reward playing the role of energy and the prior that of entropy.
 
 In experiment, the cost is dominated by matter: samples, instruments and human
@@ -252,11 +264,13 @@ experiments and computational predictions in a continuous, self-driving
 cycle~\cite{Liang2025AMASE}. So far these laboratories have relied mostly on
 task-specific automation and optimizers. General-purpose agents now reach the
 instruments of physics directly, and they can plan, troubleshoot and interpret
-as well as execute. In the qubit example, expert calibration knowledge, mostly tacit, was distilled into reusable skills. These are
+as well as execute. In the qubit example, the calibration know-how of experts,
+much of it never written down, was turned into reusable skills. These are
 decision trees that package measurement commands together with
 \emph{quantitative acceptance criteria}. An agent then executed them across the
 chip, and the decision logic transferred to new devices~\cite{Xu2026Vibe}. The
-lesson is that the verifier is the interface. An experiment becomes
+lesson is that an agent works with an experiment through its acceptance
+criteria. An experiment becomes
 automatable not when a robot is attached, but when success is defined
 precisely at every step. Because progress scales as $B/c$, cutting the
 turnaround of an experiment from a week to a day is worth as much as a
@@ -371,8 +385,8 @@ in China as elsewhere, runs on a small number of foundation models, most of
 them developed abroad. Researchers choose them for a simple reason: at the
 research frontier, a gap in model capability is often decisive. Domestic
 models currently trail the frontier on research-level tasks. Their developers
-have so far not made fundamental science a primary target. Rarely discussed
-openly, this has two consequences. First, the base layer of
+have so far not made fundamental science a primary target. This situation is
+rarely discussed openly, but it has two consequences. First, the base layer of
 ``physics in the age of AI'' rests on capabilities that the community neither
 controls nor shapes. This is a strategic dependence that deepens with every
 working day. Second, the trajectories flow out with the queries. They
@@ -382,8 +396,9 @@ feeding back into domestic models.
 It is tempting to conclude that domestic models must first catch up, through
 engineering and distillation, before serious scientific use can be considered.
 The causality more likely runs the other way. Open research problems are the
-most demanding environment for long-horizon reasoning and coordination,
-because their verifiers cannot be gamed by recalling the training data.
+most demanding environment for long-horizon reasoning and coordination. Their
+answers are not in any training data, so a model cannot pass their verifiers
+by recall.
 Distillation can only follow the frontier; training on science is a way to
 move it. Large-scale multi-agent search of the kind that produced the
 Navier--Stokes result~\cite{OpenAI2026NS} is a particularly natural
