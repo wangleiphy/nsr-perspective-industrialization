@@ -146,3 +146,28 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
 - Added a "Key points" box after the keywords: (1) the loop: the agentic loop is the scientific loop;
   (2) verification feedback cost: it decides how fast AI transforms a field; physics, too, can be
   industrialized by relentlessly driving this cost down. The body text is unchanged.
+
+## v0.19 (2026-12-13): three key points; bits-to-atoms spine
+- Checked against the annotated PDF (`Main-noted.pdf`): the only substantive change it carried
+  was already in the local abstract edit — the two ingredients are now a foundation model and a
+  reliable verifier (not "a model and a loop"), and the subtitle was dropped. Margin notes of the
+  coauthor asked "why?" at "with frozen parameters" (Fig. 1 caption) and "?"/"?!" at "the scientific
+  method under another name".
+- The loop: the frozen-parameters/frozen-parameters material is compressed to "the model proposes;
+  the loop remembers", dropped from the Fig. 1 caption, and "the scientific method under another
+  name" is now "a familiar step of the scientific method".
+- The paper is now organized around the three key points (also the three bullets in the box):
+  (1) the loop; (2) verification feedback cost; (3) from bits to atoms.
+- Structure: The loop → Verification feedback cost → Shortening and opening loops → From bits to
+  atoms (Mathematics / Computation / Experiment) → Why physics is not mathematics →
+  Industrialization (The engine / New bottlenecks) → Outlook.
+- The old "Shortening the loop" and "Opening new loops" sections, each of which walked through
+  theory/computation/experiment, are merged into one section organized by world, so each world now
+  carries both levers once. "Physics is not mathematics" is promoted from a subsection of
+  Industrialization to its own section: it is the bridge from atoms to industrialization.
+- Removed cross-section duplication: "mathematics went first" (was in three places), "the model sets
+  the ceiling" (was in two).
+- Deliberately not addressed: the exact results paragraph on Haldane gap / area law now sits under
+  "Mathematics", which is where formalization belongs, but it is the one place where physics appears
+  inside the bits section. If it reads as a detour, the alternative is to move it into
+  "Why physics is not mathematics".
