@@ -201,3 +201,8 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
   subsection) no longer repeats the abstract: it now opens from the verifier ("already fast and
   exact") and then names the second ingredient.
 - "organized the way manufacturing was organized" -> "organized the way manufacturing was by".
+
+## v0.21 fix (2026-12-13)
+- The abstract's two ingredients are again "foundation models" + "a reliable verifier"; the agentic
+  loop is the mechanism that puts the two to work, not itself an ingredient. (An earlier draft of
+  v0.21 had replaced the verifier with the loop, which left "its verifier" without an antecedent.)
