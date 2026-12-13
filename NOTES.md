@@ -189,3 +189,15 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
 - Abstract opening rewritten: "The most conspicuous progress that AI has made in research so far
   has come in mathematics." Replaces "Recent progress in mathematics rests on...", which named no
   agent.
+
+## v0.21 (2026-12-13): proofread pass
+- Abstract opening (user's rewrite): "Recent advances in AI for mathematics rest on two ingredients";
+  typo "mathmatics" corrected, "advances ... rests" agreement fixed. The clause "which is why
+  mathematics moved first" became "and mathematics came first because its verifier, a proof checker,
+  runs entirely in bits", so the abstract states the reason instead of asserting the ordering.
+- Key point 2 was redundant ("sets its pace and decides how fast ... transforms"); now just the
+  latter.
+- "Mathematics moved first because both ingredients are at their strongest there" (in the Mathematics
+  subsection) no longer repeats the abstract: it now opens from the verifier ("already fast and
+  exact") and then names the second ingredient.
+- "organized the way manufacturing was organized" -> "organized the way manufacturing was by".

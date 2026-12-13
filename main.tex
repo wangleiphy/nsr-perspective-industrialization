@@ -45,14 +45,14 @@
 % ---------------------------------------------------------------------
 \begin{abstract}
 \noindent
-The most conspicuous progress that AI has made in research so far has come in
-mathematics. It rests on two ingredients: foundation models capable of
+Recent advances in AI for mathematics rest on two ingredients: foundation models capable of
 research-level reasoning, and an agentic loop that puts them to work. The
 agentic loop is the scientific loop: propose, act, verify, reflect.
 Its pace is set at the verify step, by the cost of closing the loop. This
-Perspective argues that this \emph{verification feedback cost}, not
+Perspective argues that the \emph{verification feedback cost}, not
 intelligence alone, decides how fast AI changes a field. Theory, computation
-and experiment sit at increasing costs, which is why mathematics moved first.
+and experiment sit at increasing costs, and mathematics came first because its
+verifier, a proof checker, runs entirely in bits.
 The same picture covers all methodological progress, by humans and machines
 alike, and that progress comes in two kinds. Speed-ups shorten existing loops;
 examples are machine-learning force fields and Hamiltonians, autonomous
@@ -79,8 +79,7 @@ industrialization of research; foundation models for science
   \item \textbf{The loop.} The agentic loop is the scientific loop: propose,
   act, verify, reflect.
   \item \textbf{Verification feedback cost.} The cost of closing that loop,
-  not intelligence alone, sets its pace and decides how fast AI transforms a
-  field.
+  not intelligence alone, decides how fast AI transforms a field.
   \item \textbf{From bits to atoms.} The loop has industrialized the work that
   can be checked inside a computer. Physics is next, and it must close the loop
   through Nature.
@@ -229,12 +228,11 @@ each world, but they look different, because the verifier does.
 
 \subsection*{Mathematics: the loop at full speed}
 
-Mathematics moved first because both ingredients are at their strongest there:
-frontier models are trained heavily on mathematical reasoning, and a proof
-checker closes the loop cheaply and with certainty. The verifier is already
-fast, so the gain comes from running the loop at scale. The Navier--Stokes and
-Riemann efforts used thousands of agents in parallel, with a proof assistant
-acting as an incorruptible referee for every
+In mathematics the verifier is already fast and exact, so the gain comes from
+running the loop at scale. Frontier models are also trained heavily on
+mathematical reasoning, so both ingredients are at their strongest here. The
+Navier--Stokes and Riemann efforts used thousands of agents in parallel, with a
+proof assistant acting as an incorruptible referee for every
 lemma~\cite{OpenAI2026NS,Castelvecchi2026RH}. Machine checking also shortens
 the loop of peer review. On the day the Riemann proof appeared, a
 human-written proof of the generalized Riemann hypothesis was also posted.
@@ -374,7 +372,7 @@ physicists do not know, including those at the heart of our own field.
 \section*{Industrialization}
 
 When loops are cheap and their verifiers standardized, research can be
-organized the way manufacturing was organized by the industrial revolution. It
+organized the way manufacturing was by the industrial revolution. It
 becomes parallel: thousands of agents rather than one student. It becomes
 standardized, through skills, acceptance criteria, formal statements and
 benchmarks. And it is measured by throughput. Autonomous laboratories are the
