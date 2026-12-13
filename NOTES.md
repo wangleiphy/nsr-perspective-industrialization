@@ -171,3 +171,16 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
   "Mathematics", which is where formalization belongs, but it is the one place where physics appears
   inside the bits section. If it reads as a detour, the alternative is to move it into
   "Why physics is not mathematics".
+
+## v0.20 (2026-12-13)
+- The Haldane-gap / area-law paragraph moved out of "Mathematics" into "Why physics is not
+  mathematics", together with the formalization paragraph. Reason (user): these are mathematical
+  physics results that physicists already know from physics arguments, so they belong with
+  "physics must acquire machine-checkable verifiers", not with the mathematics section.
+  The lead sentence is now "The first steps are already under way in mathematical physics, where
+  statements are close to theorems." Mathematics ends with one sentence pointing forward.
+- Fig. 1: Verification is now at the top and the Foundation model at the bottom (user request), the
+  circulation is clockwise, and the model box reads "reason, propose". The references to "the top of
+  Fig. 1" in the text became "the bottom".
+- Fig. 1 caption: "reasons and proposes a candidate". The frozen-parameter phrase has been gone since
+  v0.19, so nothing there needed changing.

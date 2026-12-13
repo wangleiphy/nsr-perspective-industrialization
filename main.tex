@@ -110,7 +110,7 @@ times over.
   \centering
   \resizebox{0.5\textwidth}{!}{\input{fig_loop.tex}}
   \caption{\textbf{The agentic loop is the scientific loop.} A foundation
-  model proposes a candidate. A tool acts on it by computing or measuring, and
+  model reasons and proposes a candidate. A tool acts on it by computing or measuring, and
   a verifier (a proof checker, a simulation or Nature) judges the outcome.
   Reflecting on the verdict, the agent updates its notes and reusable skills,
   and the loop repeats. The cost per lap, $c$, sets the pace.}
@@ -238,30 +238,8 @@ lemma~\cite{OpenAI2026NS,Castelvecchi2026RH}. Machine checking also shortens
 the loop of peer review. On the day the Riemann proof appeared, a
 human-written proof of the generalized Riemann hypothesis was also posted.
 Within hours, readers working with AI models had flagged problems in
-it~\cite{Vakil2026GRH}.
-
-Opening new loops in mathematics means creating verifiers where there were
-none. Stating physical claims and their approximations in a form a machine can
-check would bring parts of theoretical physics into the regime that mathematics
-now enjoys~\cite{Krippendorf2026Formal}. Without such verifiers, the danger is
-not that agents cannot produce physics. It is that they produce more of it than
-anyone can check.
-
-Exact results are where this is happening first. In the autumn of 2026,
-AI-generated manuscripts included rigorous proofs of statements that physicists
-had long taken for granted~\cite{OpenAIMath}. One was a uniform Haldane gap
-for the periodic spin-1 Heisenberg chain. Another was an area law for the
-ground states of gapped two-dimensional systems. Human researchers have since
-checked, digested or formalized both in Lean~\cite{Lu2026Haldane,AreaLaw2D}.
-A physicist is tempted to shrug. Haldane was right in 1983, and tensor-network
-simulations ``knew'' the area law all along. That attitude misreads what has
-changed. A rigorous result turns a belief, however well supported by numerics
-and intuition, into a verified statement on which other loops can build.
-Digesting the machine's proof of the Haldane gap has already yielded sharper
-bounds and gaps certified for further spin chains~\cite{Lu2026Haldane}. More
-importantly, a loop that proves what we already believe will not stop there.
-Today it confirms our textbooks. Tomorrow it will reach problems whose answers
-physicists do not know, including those at the heart of our own field.
+it~\cite{Vakil2026GRH}. Opening new loops is the harder lever, and in physics
+it begins with formalization, which I take up below.
 
 \subsection*{Computation: amortizing the verifier}
 
@@ -370,6 +348,27 @@ machine, mathematics is becoming more like an experimental science. To be
 industrialized, physics must move the other way and acquire machine-checkable
 verifiers at every level.
 
+Stating physical claims and their approximations in a form a machine can check
+would bring parts of theoretical physics into the regime that mathematics now
+enjoys~\cite{Krippendorf2026Formal}. Without such verifiers, the danger is not
+that agents cannot produce physics. It is that they produce more of it than
+anyone can check. The first steps are already under way in mathematical
+physics, where statements are close to theorems. In the autumn of 2026,
+AI-generated manuscripts included rigorous proofs of results that physicists
+knew from physics arguments~\cite{OpenAIMath}. One was a uniform Haldane gap
+for the periodic spin-1 Heisenberg chain. Another was an area law for the
+ground states of gapped two-dimensional systems. Human researchers have since
+checked, digested or formalized both in Lean~\cite{Lu2026Haldane,AreaLaw2D}.
+A physicist is tempted to shrug. Haldane was right in 1983, and tensor-network
+simulations ``knew'' the area law all along. That attitude misreads what has
+changed. A rigorous result turns a belief, however well supported by numerics
+and intuition, into a verified statement on which other loops can build.
+Digesting the machine's proof of the Haldane gap has already yielded sharper
+bounds and gaps certified for further spin chains~\cite{Lu2026Haldane}. More
+importantly, a loop that proves what we already believe will not stop there.
+Today it confirms our textbooks. Tomorrow it will reach problems whose answers
+physicists do not know, including those at the heart of our own field.
+
 % =====================================================================
 \section*{Industrialization}
 
@@ -388,7 +387,7 @@ newly opened loop extends its reach.
 
 \subsection*{The engine: foundation models for science}
 
-Every loop in this picture runs on a foundation model, the box at the top of
+Every loop in this picture runs on a foundation model, the box at the bottom of
 Fig.~\ref{fig:loop}.
 Verifiers, instruments and autonomous laboratories are the machinery of
 industrialized research. A model that can do science is its engine, and no

@@ -1,5 +1,6 @@
 % Figure: the discovery loop, drawn in the spirit of the DMFT self-consistency-loop diagrams:
 % a single thick circle with four high-level boxes on it.
+% Circulation is clockwise: propose (bottom) -> act (left) -> verify (top) -> reflect (right).
 \begin{tikzpicture}[x=1cm,y=1cm,
     box/.style={draw=#1,line width=1.4pt,rounded corners=5pt,fill=white,align=center,
                 inner sep=5pt,font=\small},
@@ -8,16 +9,16 @@
   \def\R{3.0}
 
   % loop arcs (clockwise), leaving room for the boxes
-  \draw[lp] (55:\R)   arc[start angle=55,   end angle=15,   radius=\R];
-  \draw[lp] (-15:\R)  arc[start angle=-15,  end angle=-57,  radius=\R];
-  \draw[lp] (-123:\R) arc[start angle=-123, end angle=-165, radius=\R];
-  \draw[lp] (165:\R)  arc[start angle=165,  end angle=125,  radius=\R];
+  \draw[lp] (245:\R) arc[start angle=245, end angle=205, radius=\R];
+  \draw[lp] (155:\R) arc[start angle=155, end angle=115, radius=\R];
+  \draw[lp] (65:\R)  arc[start angle=65,  end angle=25,  radius=\R];
+  \draw[lp] (-25:\R) arc[start angle=-25, end angle=-65, radius=\R];
 
   % the four stations
-  \node[box=expcol]   (fm)  at (90:\R)  {\textbf{Foundation model}\\[-1pt]{\footnotesize propose}};
-  \node[box=compcol]  (act) at (0:\R)   {\textbf{Act}\\[-1pt]{\footnotesize compute, measure}};
-  \node[box=agentred] (ver) at (-90:\R) {\textbf{Verification}\\[-1pt]{\footnotesize proof checker,}\\[-2pt]{\footnotesize simulation, Nature}};
-  \node[box=gray!60]  (ctx) at (180:\R) {\textbf{Reflect}\\[-1pt]{\footnotesize update skills,}\\[-2pt]{\footnotesize memory}};
+  \node[box=agentred] (ver) at (90:\R)  {\textbf{Verification}\\[-1pt]{\footnotesize proof checker,}\\[-2pt]{\footnotesize simulation, Nature}};
+  \node[box=gray!60]  (ctx) at (0:\R)   {\textbf{Reflect}\\[-1pt]{\footnotesize update skills,}\\[-2pt]{\footnotesize memory}};
+  \node[box=expcol]   (fm)  at (-90:\R) {\textbf{Foundation model}\\[-1pt]{\footnotesize reason, propose}};
+  \node[box=compcol]  (act) at (180:\R) {\textbf{Act}\\[-1pt]{\footnotesize compute, measure}};
 
   % centre
   \node[font=\itshape,text=gray!35!black] at (0,0.22) {discovery loop};
