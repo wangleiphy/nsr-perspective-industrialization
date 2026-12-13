@@ -219,3 +219,9 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
   the pair productive is the loop around them, which carries the memory", to match the abstract's
   two ingredients (model + verifier).
 - Dropped "and so open new loops" from the abstract and stated the new-loop clause explicitly.
+
+## v0.23 (2026-12-13)
+- Title changed to "Industrializing the Discovery in Physics" (coauthor suggestion).
+- Format check against the NSR Manuscript Instructions: the Perspective type is 1000 words, <10 refs,
+  1 figure, and no section headings. The current draft is 3,889 words, 26 refs, 2 figures and 12
+  headings, so the section structure question is downstream of an article-type decision.
