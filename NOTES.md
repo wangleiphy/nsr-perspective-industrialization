@@ -206,3 +206,16 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
 - The abstract's two ingredients are again "foundation models" + "a reliable verifier"; the agentic
   loop is the mechanism that puts the two to work, not itself an ingredient. (An earlier draft of
   v0.21 had replaced the verifier with the loop, which left "its verifier" without an antecedent.)
+
+## v0.22 (2026-12-13): de-AI pass and regression check
+- Removed the only em dashes in the manuscript (they were in the abstract's apposition).
+- Abstract: separated the definition of the verification feedback cost from the claim about it (the two
+  adjacent sentences both repeated "the cost of closing the loop"); "Physics" capitalized in
+  "This Perspective argues".
+- Regression fixed: the loop section still said "a point I return to below" about the model setting the
+  ceiling of every loop, but the engine subsection no longer made that point (it was cut during the
+  v0.19 de-duplication). The claim is back in the engine subsection, phrased with its reason.
+- "The model proposes; the loop remembers" became "the model proposes; the verifier judges. What makes
+  the pair productive is the loop around them, which carries the memory", to match the abstract's
+  two ingredients (model + verifier).
+- Dropped "and so open new loops" from the abstract and stated the new-loop clause explicitly.
