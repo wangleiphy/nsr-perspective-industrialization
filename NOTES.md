@@ -184,3 +184,8 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
   Fig. 1" in the text became "the bottom".
 - Fig. 1 caption: "reasons and proposes a candidate". The frozen-parameter phrase has been gone since
   v0.19, so nothing there needed changing.
+
+## v0.20 addendum
+- Abstract opening rewritten: "The most conspicuous progress that AI has made in research so far
+  has come in mathematics." Replaces "Recent progress in mathematics rests on...", which named no
+  agent.
