@@ -1,8 +1,8 @@
 % =====================================================================
-%  Industrializing the Discovery in Physics
+%  Industrializing the Discovery of New Physics
 %  Perspective for National Science Review (NSR)
-%  Draft v0.19 -- 2026-12-13 (three key points: the loop; feedback cost;
-%  from bits to atoms)
+%  Draft v0.24 -- 2026-12-13 (numbered sections: 1 loop, 2 bits to atoms,
+%  3 industrialization, 4 outlook)
 %
 %  Compile:  latexmk -pdf main.tex      (pdflatex + bibtex)
 %  Figures: fig_loop.tex (Fig. 1), fig_feedback.tex (Fig. 2)
@@ -33,7 +33,7 @@
 
 \newcommand{\todo}[1]{\textcolor{red}{[TODO: #1]}}
 
-\title{\textbf{Industrializing the Discovery in Physics}}
+\title{\textbf{Industrializing the Discovery of New Physics}}
 %\author{Lei Wang\\[2pt]
 %\small Institute of Physics, Chinese Academy of Sciences, Beijing, China \todo{full affiliation}\\
 %\small \todo{corresponding e-mail}}
@@ -87,7 +87,7 @@ industrialization of research; foundation models for science
 \end{itemize}
 
 % =====================================================================
-\section*{The loop}
+\section{The loop}
 
 The autumn of 2026 brought a series of startling announcements. A proof that
 the forced Navier--Stokes equations can develop a finite-time singularity was
@@ -110,13 +110,15 @@ times over.
 \begin{figure}[t]
   \centering
   \resizebox{0.5\textwidth}{!}{\input{fig_loop.tex}}
-  \caption{\textbf{The agentic loop is the scientific loop.} A foundation
+  \caption{\textbf{The discovery loop.} A foundation
   model reasons and proposes a candidate. A tool acts on it by computing or measuring, and
   a verifier (a proof checker, a simulation or Nature) judges the outcome.
   Reflecting on the verdict, the agent updates its notes and reusable skills,
   and the loop repeats. The cost per lap, $c$, sets the pace.}
   \label{fig:loop}
 \end{figure}
+
+\subsection{The agentic loop is the scientific loop}
 
 The agentic loop \emph{is} the scientific loop (Fig.~\ref{fig:loop}). An
 agent is a language model equipped with tools, memory and feedback. It proposes,
@@ -137,7 +139,7 @@ context afresh before each proposal, so what improves from one lap to the next
 is the loop, not the model. The model only needs to be intelligent enough to
 propose sensible candidates, and the loop does the rest.
 ``Intelligent enough'' is the crux, however: the model sets the ceiling of
-every loop, a point I return to below. Such loops range from a single agent
+every loop, a point I return to in Section~\ref{sec:engine}. Such loops range from a single agent
 editing a training script
 overnight~\cite{Karpathy2026Autoresearch} to evolving populations of
 programs~\cite{Novikov2025AlphaEvolve} and the thousands of agents that worked
@@ -158,7 +160,7 @@ central scientific act. The other is the cost of checking whether a candidate
 achieves it.
 
 % =====================================================================
-\section*{Verification feedback cost}
+\subsection{Verification feedback cost}
 
 \begin{figure}[t]
   \centering
@@ -183,7 +185,7 @@ the Riemann hypothesis is harder than calibrating a qubit. For an agent that
 can try thousands of ideas in parallel, the cost and reliability of the
 verifier matter most. Mathematics has the cheapest and most trustworthy
 verifier, which is one reason it went first. Theoretical physics is close to
-mathematics in cost but far from it in trust, for a reason I take up below.
+mathematics in cost but far from it in trust, for reasons given in Section~\ref{sec:notmath}.
 
 The three modes are best seen not as separate cultures but as \emph{nested
 loops} running at different clock speeds. A theory loop proposes mechanisms
@@ -200,7 +202,7 @@ proof checkers, all of which live in the world of bits. Physics offers the
 most demanding reward of all: agreement with Nature.
 
 % =====================================================================
-\section*{Shortening and opening loops}
+\subsection{Shortening and opening loops}
 
 The loop picture offers a simple way to think about progress in the methods
 of physics. Every new algorithm, faster code or better instrument does one of
@@ -221,14 +223,14 @@ Algorithmic development, speed-up and new apparatus are therefore not three
 separate topics. They are moves on the same diagram.
 
 % =====================================================================
-\section*{From bits to atoms}
+\section{From bits to atoms}
 
-These loops have so far run almost entirely in the world of bits. The rest of
-this Perspective follows the cost axis of Fig.~\ref{fig:feedback} outward,
+These loops have so far run almost entirely in the world of bits. This
+section follows the cost axis of Fig.~\ref{fig:feedback} outward,
 from mathematics, through computation, to Nature. The two levers appear in
 each world, but they look different, because the verifier does.
 
-\subsection*{Mathematics: the loop at full speed}
+\subsection{Mathematics: the loop at full speed}
 
 In mathematics the verifier is already fast and exact, so the gain comes from
 running the loop at scale. Frontier models are also trained heavily on
@@ -240,9 +242,9 @@ the loop of peer review. On the day the Riemann proof appeared, a
 human-written proof of the generalized Riemann hypothesis was also posted.
 Within hours, readers working with AI models had flagged problems in
 it~\cite{Vakil2026GRH}. Opening new loops is the harder lever, and in physics
-it begins with formalization, which I take up below.
+it begins with formalization (Section~\ref{sec:notmath}).
 
-\subsection*{Computation: amortizing the verifier}
+\subsection{Computation: amortizing the verifier}
 
 In computation, the key idea is to \emph{amortize} an expensive verifier: pay
 once to train a cheap learned model that imitates it, then use that model many
@@ -269,7 +271,7 @@ can optimize. The same holds for any new algorithm that converges where others
 fail. It supplies a reference against which candidate answers can be scored for
 the first time.
 
-\subsection*{Experiment: reaching into Nature}
+\subsection{Experiment: reaching into Nature}
 
 In experiment, the cost is dominated by matter: samples, instruments and human
 hands. Autonomous laboratories attack this cost head-on. Robots prepare and
@@ -315,7 +317,7 @@ principles to many-body methods and finally to experiment. Every surrogate
 should also report an honest error bar.
 
 % =====================================================================
-\section*{Why physics is not mathematics}
+\subsection{Why physics is not mathematics}\label{sec:notmath}
 
 Can physics be industrialized the way mathematics now is? Only in part, and
 the reasons are instructive. Mathematics has a single verifier that is cheap,
@@ -371,7 +373,7 @@ Today it confirms our textbooks. Tomorrow it will reach problems whose answers
 physicists do not know, including those at the heart of our own field.
 
 % =====================================================================
-\section*{Industrialization}
+\section{Industrialization}
 
 When loops are cheap and their verifiers standardized, research can be
 organized the way manufacturing was by the industrial revolution. It
@@ -386,7 +388,7 @@ research. AI makes it possible but does not guarantee it. It arrives problem by
 problem, in the order set by Fig.~\ref{fig:feedback}, and every shortened or
 newly opened loop extends its reach.
 
-\subsection*{The engine: foundation models for science}
+\subsection{The engine: foundation models for science}\label{sec:engine}
 
 Every loop in this picture runs on a foundation model, the box at the bottom of
 Fig.~\ref{fig:loop}.
@@ -449,7 +451,7 @@ criteria and outcomes of each step, are the most valuable of all. Closing this
 outer loop would let models grow through science, and science grow with its
 own models.
 
-\subsection*{New bottlenecks}
+\subsection{New bottlenecks}
 
 Industrialization shifts the bottleneck rather than removing it. The first new
 bottleneck is evaluation. When a summer school of more than a hundred students
@@ -470,7 +472,7 @@ hard problem into steps that can be verified. Another is designing new
 verifiers. A third is turning verified results into physical insight.
 
 % =====================================================================
-\section*{Outlook}
+\section{Outlook}
 
 If cognition becomes abundant, what is left for physicists? The loop picture
 gives a concrete answer: everything that \emph{defines} the loop rather than

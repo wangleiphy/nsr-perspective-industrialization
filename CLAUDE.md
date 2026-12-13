@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A LaTeX manuscript: the NSR (National Science Review) Perspective "The industrialization of physics research" by 王磊 (Lei Wang). It is a paper, not software. There are no tests or linters. "Verification" means a clean compile plus checking every factual or bibliographic claim against a primary source.
+A LaTeX manuscript: the NSR (National Science Review) Perspective "Industrializing the Discovery of New Physics" by 王磊 (Lei Wang). It is a paper, not software. There are no tests or linters. "Verification" means a clean compile plus checking every factual or bibliographic claim against a primary source.
 
 ## Build
 
@@ -17,18 +17,18 @@ Check `main.log` for undefined references or citations after each build. Build p
 
 ## Files
 
-- `main.tex`: single-file manuscript. It uses unnumbered sections (`\section*`): The loop → Feedback cost → One framework for methodological progress → Shortening the loop → Opening new loops → Industrialization (subsections: The engine / Physics is not mathematics / New bottlenecks) → Outlook. There is a "Key points" box after the keywords. `\todo{}` (red) marks placeholders such as affiliation, e-mail, funding and COI. The author block is commented out.
+- `main.tex`: single-file manuscript with numbered sections (`\section`/`\subsection`, shown as 1.1, 1.2, …), organized around the three key points in the "Key points" box after the keywords: 1 The loop (1.1 agentic loop = scientific loop, 1.2 Verification feedback cost, 1.3 Shortening and opening loops) → 2 From bits to atoms (2.1 Mathematics, 2.2 Computation, 2.3 Experiment, 2.4 Why physics is not mathematics) → 3 Industrialization (3.1 The engine, 3.2 New bottlenecks) → 4 Outlook. Cross-references use `\label{sec:…}`/`Section~\ref{…}`, not "below". `\todo{}` (red) marks placeholders such as affiliation, e-mail, funding and COI. The author block is commented out.
 - `fig_loop.tex`: Fig. 1 (the discovery loop as a minimal TikZ circle: propose → act → verify → reflect), input via `\resizebox{0.5\textwidth}`.
 - `fig_feedback.tex`: Fig. 2 (verification feedback cost across theory/computation/experiment). It uses the PNG icons in `figures/`.
 - `fig_surf.tex`: retired (surfing/climbing figure). Kept on disk but not input.
 - `refs.bib`: holds about 50 entries, more than are cited. The extras are dropped citations kept for possible reuse, so don't prune them.
 - `NOTES.md`: the running changelog (v0.1 → v0.18+) and open-checks list. Read it first. It records why things were added or removed. Append a new `## v0.N (date)` entry for each substantive revision.
 
-The header comment of `main.tex` (claiming "v0.8" and listing `fig_surf.tex`) is stale. The real version history is in NOTES.md and git.
+The real version history is in NOTES.md and git.
 
 ## Version control
 
-The project uses git with a private remote (`github.com/wangleiphy/nsr-perspective-industrialization`). Use commits for history, not `.bak_*` snapshots: those are git-ignored legacy files from before git. Don't delete the existing ones.
+The project uses git with a **public** remote (`github.com/wangleiphy/nsr-perspective-industrialization`, made public 2026-12-13), so everything committed is published. Use commits for history, not `.bak_*` snapshots: those are git-ignored legacy files from before git. Don't delete the existing ones.
 
 ## Content rules (from the user's past instructions, recorded in NOTES.md)
 
@@ -43,4 +43,4 @@ The project uses git with a private remote (`github.com/wangleiphy/nsr-perspecti
 
 The framing comes from the user's talk "Physics at the Dawn of AGI", including its *hidden* slides. Those are only in the Keynote file `~/Library/Mobile Documents/com~apple~Keynote/Documents/AGI-Physics.key`, not in the public PDF. Read them via osascript or the keynote MCP tools. NOTES.md maps slide numbers to sections.
 
-NSR Perspective length and reference limits have not been verified. Last count: about 3,000 words, 2 figures, 26 references.
+NSR Manuscript Instructions (checked 2026-12-13) limit a Perspective to 1,000 words, <10 references, 1 figure and no section headings. The user decided (2026-12-13) to ignore the word limit and keep numbered sections; the draft is about 3,900 words, 2 figures, 26 references.

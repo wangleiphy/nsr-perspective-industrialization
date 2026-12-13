@@ -225,3 +225,16 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
 - Format check against the NSR Manuscript Instructions: the Perspective type is 1000 words, <10 refs,
   1 figure, and no section headings. The current draft is 3,889 words, 26 refs, 2 figures and 12
   headings, so the section structure question is downstream of an article-type decision.
+
+## v0.24 (2026-12-13): numbered, hierarchical sections
+- Title (final, per user): "Industrializing the Discovery of New Physics".
+- User decision: ignore NSR's 1,000-word Perspective limit for now; merge sections by logic and number
+  them (1.1, 1.2, ...). Structure follows the three key points:
+  1 The loop (1.1 The agentic loop is the scientific loop; 1.2 Verification feedback cost;
+  1.3 Shortening and opening loops) → 2 From bits to atoms (2.1 Mathematics; 2.2 Computation;
+  2.3 Experiment; 2.4 Why physics is not mathematics) → 3 Industrialization (3.1 The engine;
+  3.2 New bottlenecks) → 4 Outlook. 12 headings at one level → 4 sections + 10 subsections.
+- "Why physics is not mathematics" became 2.4: it concludes the bits-to-atoms argument.
+- Forward references ("below") are now numbered cross-references (Section 2.4, Section 3.1).
+  "The rest of this Perspective follows the cost axis" → "This section follows ...".
+- Fig. 1 caption title shortened to "The discovery loop" so it no longer repeats heading 1.1.
