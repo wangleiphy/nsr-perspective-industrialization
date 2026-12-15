@@ -413,3 +413,21 @@ place, cut side details ruthlessly, keep the China-model paragraph and the math-
   lives in atoms, is far more demanding." §2: physics industrialized "in the order of verification feedback cost ...,
   from bits to atoms". Abstract ("entirely in bits"), key point 1 and the closing paragraph already carried it.
   Abstract: "Physics will be industrialized piece by piece, in the order of verification feedback cost, from bits to atoms."
+
+## v0.35 (2026-12-15): Nature at the centre of §3, per user's key-point edits
+User rewrote the key points: (1) the agentic loop = foundation model + verifiers = the scientific method;
+(2) industrialization "after math, from theory to computation and then to experiment", driven by AI foundation models;
+(3) §3 renamed back to "What remains for physicists", with the three tasks framed around Nature: accelerate and reduce
+the cost of feedback from Nature, create new means to probe Nature, understand Nature.
+- Key points: user's content kept, grammar polished. README key points synced.
+- Abstract: "After mathematics, physics research will be industrialized from theory to computation and then to
+  experiment, in the order of verification feedback cost, from bits to atoms. What remains for physicists centres on
+  Nature." Tool examples now sorted by how they reach Nature: directly (autonomous labs, instrument agents) or through
+  faithful simulations (MLFFs); "new apparatus, algorithms and formalisms" probe Nature; "understand Nature".
+- §2: "After mathematics, physics will be industrialized piece by piece ...: first theory, then computation, then
+  experiment, moving from bits to atoms."
+- §3: intro "three tasks, and all three concern Nature"; task 1 separates shortening the path to Nature (instruments)
+  from shortening the simulations that stand in for it; task 2 "new means of probing Nature"; task 3 "understand
+  Nature, which is the reason for running the loops at all", plus a link back to §1 (physical insight is part of the
+  verifier). Closing: "Reducing the cost of feedback from Nature, finding new ways to probe it, and understanding what
+  it tells us have always been the business of physicists."

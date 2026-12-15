@@ -70,14 +70,16 @@ verifier of physics is Nature, which is expensive, noisy, and not easily
 scaled up with compute. Where loops become cheap and standardized, research
 can be industrialized: run in parallel, at scale, and driven by foundation
 models for science, which in turn learn from the research trajectories that
-the loops record. Physics will be industrialized piece by piece, in the order
-of verification feedback cost, from bits to atoms. Much remains for physicists. They accelerate
-feedback by shortening existing loops, as machine-learning force fields,
-autonomous laboratories and instrument-operating agents do. They create new
-means of exploration by opening new loops, with new formalisms, algorithms and
-apparatus that provide verifiable signals that did not exist before. And they
-must understand the answers, because a verified result is not yet an
-understood one.
+the loops record. After mathematics, physics research will be
+industrialized from theory to computation and then to experiment, in the
+order of verification feedback cost, from bits to atoms. What remains for
+physicists centres on Nature. Physicists accelerate feedback from Nature and
+reduce its cost, whether directly, as autonomous laboratories and
+instrument-operating agents do, or through faithful simulations, as
+machine-learning force fields do. Physicists create new means of probing
+Nature, with new apparatus, algorithms and formalisms that provide verifiable
+signals that did not exist before. And physicists must understand Nature,
+because a verified result is not yet an understood one.
 \end{abstract}
 
 \medskip
@@ -87,18 +89,15 @@ industrialization of research; foundation models for science
 \medskip
 \noindent\textbf{Key points}
 \begin{itemize}
-  \item \textbf{The discovery loop.} An AI agent works in a loop of propose,
-  act, verify and reflect, which is the loop of the scientific method. The
-  cost of closing this loop, not intelligence alone, decides how fast AI
-  transforms a field: mathematics, verified in bits, went first, while
-  physics must close its loops through Nature.
+  \item \textbf{The discovery loop.} The agentic loop of a foundation model
+  and its verifiers is nothing but the loop of the scientific method.
   \item \textbf{Industrialization of scientific research.} Where loops are
-  cheap and standardized, research runs in parallel and at scale, driven by
-  foundation models for science. Physics is industrialized piece by piece,
-  from theory to computation to experiment.
-  \item \textbf{Much remains for physicists.} Physicists accelerate feedback
-  by shortening loops, create new means of exploration by opening loops, and
-  understand the answers.
+  cheap and standardized, research runs at scale, driven by AI foundation models. After
+  mathematics, physics research will be industrialized from theory to
+  computation and then to experiment.
+  \item \textbf{What remains for physicists.} To accelerate feedback from
+  Nature and reduce its cost, to create new means of probing Nature, and to
+  understand Nature.
 \end{itemize}
 
 % =====================================================================
@@ -223,9 +222,11 @@ research output is measured by throughput. In mathematics, the hundreds of
 manuscripts distilled from thousands of posed problems~\cite{OpenAIMath} are
 an early example. This is what we mean by the \emph{industrialization} of
 scientific research. AI makes industrialization possible but does not
-guarantee it. Physics will be industrialized piece by piece, in the order of verification feedback cost shown in Fig.~\ref{fig:feedback},
-from bits to atoms, and the process
-takes a different form in theory, computation and experiment.
+guarantee it. After mathematics, physics will be industrialized
+piece by piece, in the order of verification feedback cost shown in
+Fig.~\ref{fig:feedback}: first theory, then computation, then experiment,
+moving from bits to atoms. The process takes a different form at each
+stage.
 
 In theory, industrialization requires that claims be checked by machine. If
 physical claims and the approximations behind them were stated in a form that
@@ -317,17 +318,20 @@ scientists whose work the trajectories record. Closing this outer loop would
 let models grow through science, and let science grow with its own models.
 
 % =====================================================================
-\section{Much remains for physicists}
+\section{What remains for physicists}
 
 Industrialization does not leave physicists with less to do. The loop picture
 shows what remains: everything that \emph{defines} a loop rather than
 \emph{runs} it. Posing problems worth solving remains the central scientific
-act. Beyond that, physicists have three tasks: to accelerate feedback, to
-create new means of exploration, and to understand the answers.
+act. Beyond that, physicists have three tasks, and all three concern Nature:
+to accelerate feedback from Nature and reduce its cost, to create new means of
+probing Nature, and to understand Nature.
 
-The first task is to accelerate feedback, by \emph{shortening existing loops}.
-A faster code, a cheaper surrogate or a better-automated instrument lowers the
-cost $c$ of a verification that was already possible, and AI now builds such
+The first task is to accelerate feedback from Nature and reduce its cost, by
+\emph{shortening existing loops}. A better-automated instrument shortens the
+path to Nature directly; a faster code or a cheaper surrogate shortens the
+simulations that stand in for it. Each lowers the cost $c$ of a verification
+that was already possible, and AI now builds such
 tools alongside humans. Because the number of laps scales as $B/c$, cutting
 the turnaround of an experiment from a week to a day is worth as much as a
 sevenfold larger budget. Turnaround time, not only accuracy, should therefore
@@ -336,9 +340,9 @@ should go into verifiers, open benchmarks and instruments with programmable
 interfaces, not only into models, and autonomous laboratories and large
 experimental facilities should be designed for agentic access.
 
-The second task is to create new means of exploration, by \emph{opening new
-loops} with verifiable signals that did not exist before. New formalisms,
-algorithms and apparatus have always done this. A force field that reaches
+The second task is to create new means of probing Nature, by \emph{opening
+new loops} with verifiable signals that did not exist before. New apparatus,
+algorithms and formalisms have always done this. A force field that reaches
 length and time scales beyond first-principles simulation turns a quantity
 that could not be computed at all into a reward that an agent can optimize.
 An agent coupled to an instrument can open new loops as well. Given only an
@@ -351,13 +355,16 @@ that started in experiment thus opened new loops in computation and theory.
 New algorithms and new apparatus should therefore be valued for the
 verifiable signals they create, as well as for the results they produce.
 
-The third task is to understand the answers, because a verified result is not
-yet an understood one. The Riemann proof was certified within a day, yet the
+The third task is to understand Nature, which is the reason for running the
+loops at all. A verified result is not yet an understood one, even in
+mathematics. The Riemann proof was certified within a day, yet the
 author of the proof calls the argument ``incredibly long'' and presents it
 before having mastered the mathematics around it~\cite{Alpoge2026Remark}. A
 result that no human can explain has not yet become part of
-science~\cite{Krenn2022Understanding}. Understanding is also what judging
-results requires. At a summer school where more than a hundred students
+science~\cite{Krenn2022Understanding}. In physics, understanding is also
+part of the verifier, because physical insight tells a meaningful number from
+an artefact of an approximation. Judging results requires understanding as
+well. At a summer school where more than a hundred students
 tackled physics research problems with agents, domain experts reviewed the 84
 resulting submissions late into the night and still could not reliably pick
 out the best ones~\cite{Liu2026Gold}. When producing a result costs less than
@@ -370,9 +377,8 @@ can be outsourced; understanding cannot.
 
 The first wave of agentic AI has lived in the world of bits, and that is why
 mathematics moved first. The next wave will be decided by how fast loops can
-be closed through atoms, qubits and photons. Reducing the cost of feedback
-from Nature, and finding new ways to obtain it, has always been the business
-of physicists. The industrialization of physics research will not make
+be closed through atoms, qubits and photons. Reducing the cost of feedback from Nature, finding new ways to probe it, and
+understanding what it tells us have always been the business of physicists. The industrialization of physics research will not make
 physicists obsolete. Instead, it will make clear which parts of our work were
 the loop, and which were the reason for running it.
 

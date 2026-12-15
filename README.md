@@ -10,14 +10,13 @@ A Perspective for *National Science Review*, by Lei Wang, Yong Xu, Hongjun Xiang
 
 ## Key points
 
-- **The discovery loop.** An AI agent works in a loop of propose, act, verify and reflect, which is the loop of the
-  scientific method. The cost of closing this loop, not intelligence alone, decides how fast AI transforms a field:
-  mathematics, verified in bits, went first, while physics must close its loops through Nature.
-- **Industrialization of scientific research.** Where loops are cheap and standardized, research runs in parallel and
-  at scale, driven by foundation models for science. Physics is industrialized piece by piece, from theory to
-  computation to experiment.
-- **Much remains for physicists.** Physicists accelerate feedback by shortening loops, create new means of exploration
-  by opening loops, and understand the answers.
+- **The discovery loop.** The agentic loop of a foundation model and its verifiers is nothing but the loop of the
+  scientific method.
+- **Industrialization of scientific research.** Where loops are cheap and standardized, research runs at scale,
+  driven by AI foundation models. After mathematics, physics research will be industrialized from theory to
+  computation and then to experiment.
+- **What remains for physicists.** To accelerate feedback from Nature and reduce its cost, to create new means of
+  probing Nature, and to understand Nature.
 
 ## Files
 
