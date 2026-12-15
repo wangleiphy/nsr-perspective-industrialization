@@ -13,10 +13,10 @@ A Perspective for *National Science Review*, by Lei Wang, Yong Xu, Hongjun Xiang
 - **The discovery loop.** The agentic loop of a foundation model and its verifiers is nothing but the loop of the
   scientific method.
 - **Industrialization of scientific research.** Where loops are cheap and standardized, research runs at scale,
-  driven by AI foundation models. After mathematics, physics research will be industrialized from theory to
-  computation and then to experiment.
-- **What remains for physicists.** To accelerate feedback from Nature and reduce its cost, to create new means of
-  probing Nature, and to understand Nature.
+  driven by foundation models for science. After mathematics, physics research will be industrialized piece by piece,
+  wherever its loops become cheap; experiments are typically just the most expensive loops.
+- **What remains for physicists.** Give formal work to the machine and attend to reality: accelerate feedback from
+  Nature and reduce its cost, create new means of probing Nature, and understand Nature.
 
 ## Files
 

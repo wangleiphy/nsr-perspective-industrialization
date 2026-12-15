@@ -431,3 +431,87 @@ the cost of feedback from Nature, create new means to probe Nature, understand N
   Nature, which is the reason for running the loops at all", plus a link back to §1 (physical insight is part of the
   verifier). Closing: "Reducing the cost of feedback from Nature, finding new ways to probe it, and understanding what
   it tells us have always been the business of physicists."
+
+## v0.36 (2026-12-15): read-through for logic, citations and paragraphing
+- Paragraphing: §1 "why mathematics came first" and "physics is harder: Nature as verifier, bits vs atoms" were one
+  paragraph with two points → split; the new paragraph opens "Physics is harder." §3 task 3 split: understanding
+  Nature (Riemann/Alpöge, Krenn, link to §1) | what evaluation and education now require (summer school, education,
+  closing aphorism).
+- Repetition: §3 no longer repeats §1's "physical insight tells a meaningful number from an artefact" sentence
+  verbatim; it points to Section~\ref{sec:loop} (label added to §1).
+- Referent: "Its throughput grows with hardware" → "The throughput of experiments grows with hardware".
+- Citations: removed the second \cite{OpenAI2026NS,LeanRH2026} in the math paragraph (same facts cited in the opening
+  paragraph three paragraphs earlier). All 22 cited entries reviewed for necessity; none else removed (see reply).
+- v0.36b, per user: no strict sequence. "Experiments have no fundamental difference from theory and computation; they
+  are just typically more expensive." Abstract, key point 2, README, §1 Fig. 2 paragraph ("typically ... at increasing
+  cost") and §2 ("Theory, computation and experiment do not differ in kind: an experimental loop is a discovery loop
+  like any other, only typically more expensive, because it moves atoms rather than bits. What differs is how the cost
+  is brought down.") rewritten; "first theory, then computation, then experiment" removed everywhere.
+
+## v0.37 (2026-12-15): general remarks open §3, per user ("a crucial message of the article")
+- New first paragraph of §3: mathematics vs physics (formal world settled by proof vs real world settled by Nature);
+  much of physicists' daily work is formal (derivations, approximations, code); give the formal parts to the machine
+  and pay more attention to reality (which questions, which models capture the real system, agreement with
+  measurement); the task of physics in the age of AI is to carry the impact of automated intelligence from bits to
+  atoms. The loop-specific paragraph follows ("The loop picture makes this concrete.").
+- Abstract: "Physicists can give formal work to the machine, pay more attention to reality, and carry the impact of
+  automated intelligence from bits to atoms." Key point 3 and README: "Give formal work to the machine and attend to
+  reality: ...".
+- v0.37b, per user: the "daily work of physicists is formal" sentence was too narrow (theorists only). Rewritten: every
+  branch has formal parts (derivations in theory, code in computation, instrument control and data analysis in
+  experiment). Paragraph now opens "The difference between mathematics and physics has become more pressing than
+  ever" and cites Feynman, The Character of Physical Law (BBC 1965; Messenger Lectures, Cornell, Nov 1964), ch. 2 "The
+  Relation of Mathematics to Physics". Both quotations ("Physics is not mathematics, and mathematics is not physics.
+  One helps the other." and "into the blocks of copper and glass") checked verbatim against the MIT Press paperback text
+  (pp. 55–56); publisher/year from the book's copyright page. 23 references.
+
+## v0.38 (2026-12-15): abstract re-polished, per user ("grew hard to follow")
+- Kept the user's edits ("not only by the intelligence of the model but also by the cost of verification"; "this wave
+  of AI industrialization", typo fixed). Rewritten in three short paragraphs matching the three key points:
+  (1) two ingredients → discovery loop = scientific method → cost of verification → math first, physics harder,
+  Nature as verifier; (2) industrialization; physics piece by piece; theory/computation/experiment differ in cost, not
+  kind; (3) where physicists stand (formal work to the machine, attend to reality, bits → atoms), then the three tasks.
+- Dropped from the abstract (still in the body): the step-by-step description of the loop, the research-trajectory
+  clause, the repeated "theory, computation, experiment verify at increasing cost" sentence.
+- Machine-learning force fields AND Hamiltonians are named again in the abstract; they are also named in §3 task 1
+  ("a cheaper surrogate, such as a machine-learning force field or Hamiltonian"). §2 still cites DeePMD, MACE-MP,
+  DeepH, HamGNN.
+- ≈255 words (was ≈330).
+- v0.38b, per user: "because a verified result is not yet an understood one" was a weak reason for understanding.
+  Understanding feeds the other two tasks. Abstract now ends "because understanding is what makes the next loop faster
+  and suggests the next probe." §3 task 3 now opens with that argument (knowing which approximation to trust → cheaper
+  verifier, linked to §1; knowing what to measure or compute next → new probe), then "Without understanding, loops only
+  produce results", then the Riemann/Krenn evidence.
+
+## v0.39 (2026-12-15): new ending, consistency and adversarial readability pass, per user
+- Ending rewritten (old one repeated bits→atoms and the three tasks): industrial-revolution analogy (deciding what to
+  make and why matters more, not less) → machines will run more loops than any community of physicists → the measure
+  is how much more of Nature we understand, not how many results → keeps the last line (the loop vs the reason for
+  running it).
+- Feynman: the user's edit put our paraphrase inside Feynman's quotation marks and shortened "Messenger Lectures" to
+  "Lectures" (ambiguous with The Feynman Lectures on Physics). Restored: quotation marks enclose only verbatim text
+  ("Physics is not mathematics ... connection of words with the real world." and "into the blocks of copper and
+  glass"), checked against the book text.
+- Consistency: "AI foundation models" → "foundation models for science" (key point 2, README); American spelling
+  (judgment, artifact); "Deep-learning Hamiltonians" → "Machine-learning Hamiltonians" to match the abstract and §3;
+  MLFFs as foundation models → "universal force fields" (avoids a second sense of "foundation model").
+- Readability (from an independent adversarial review; applied the clear wins): Lean glossed at first use; "Physics is
+  harder" → "harder to verify" (it followed "proving RH is far harder than calibrating a qubit"); trust paragraph
+  opens "Physics is also far from mathematics in how much a verdict can be trusted, even in theory"; approximation
+  chain sentence clarified; long sentences split (Riemann/Lean, Haldane/area law, trajectory collection); referents
+  fixed ("such a loop ... it" → "AI proof loops ... they"; "these islands" → "these standardized loops"; "the
+  qubit-calibration example of Section 1"; "the author of the proof" → "the mathematician who found the proof");
+  geography: "flow out" → "go to the model providers along with the queries", causality sentence now states the
+  claim; "manuscripts distilled from" → "produced from"; task 2 says when an MLFF shortens a loop and when it opens one.
+- Review points not applied: re-adding "verification feedback cost" to the abstract (user removed it), renaming the
+  user's key-point wording, adding outer loop/education to the abstract (length), AIMS "survived longer" detail (would
+  need re-checking the source before changing).
+- v0.39b, per user (the "Much frontier research with agents, in China as elsewhere, ..." sentence is a typical long,
+  unclear sentence): geography paragraph rewritten in short sentences with explicit subjects (strongest models are
+  used because capability gaps are decisive → in China these are mostly models developed outside China → domestic
+  models trail and their developers have not targeted science → Chinese physicists rely on models they neither control
+  nor shape → trajectories go to the providers → causality runs the other way → why → first step → close). The
+  "base layer of physics in the age of AI" phrase dropped. Then a sweep of every sentence ≥32 words; split the ones
+  that were hard to parse (NS/Lean gloss, MLFF growth, reward functions, task-2 shorten/open, understanding/insight,
+  Riemann, summer school, outer loop). Remaining long sentences are parallel lists (scientific-method mapping,
+  nested loops, three things physicists attend to).
