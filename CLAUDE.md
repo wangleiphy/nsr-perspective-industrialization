@@ -17,7 +17,7 @@ Check `main.log` for undefined references or citations after each build. Build p
 
 ## Files
 
-- `main.tex`: single-file manuscript with numbered sections (`\section`/`\subsection`, shown as 1.1, 1.2, …), organized around the three key points in the "Key points" box after the keywords: 1 The loop (1.1 agentic loop = scientific loop, 1.2 Verification feedback cost, 1.3 Shortening and opening loops) → 2 From bits to atoms (2.1 Mathematics, 2.2 Computation, 2.3 Experiment, 2.4 Why physics is not mathematics) → 3 Industrialization (3.1 The engine, 3.2 New bottlenecks) → 4 Outlook. Cross-references use `\label{sec:…}`/`Section~\ref{…}`, not "below". `\todo{}` (red) marks placeholders such as affiliation, e-mail, funding and COI. The author block is commented out.
+- `main.tex`: single-file manuscript with five numbered sections and no subsections, following the abstract: 1 The discovery loop (Fig. 1) → 2 Verification feedback cost (Fig. 2; B/c, nested loops, why math first, why physics is not mathematics) → 3 Shortening and opening loops (theory/formalization, computation, experiment) → 4 Industrialization (definition, engine, trajectories, outer loop, geography) → 5 What remains for physicists (bottlenecks, recommendations, close). Cross-references use `\label{sec:…}`/`Section~\ref{…}`, not "below". `\todo{}` (red) marks placeholders (none left in the main text). The author block lists four authors (Wang, Xu, Xiang, Gong) with affiliations verified 2026-12-15.
 - `fig_loop.tex`: Fig. 1 (the discovery loop as a minimal TikZ circle: propose → act → verify → reflect), input via `\resizebox{0.5\textwidth}`.
 - `fig_feedback.tex`: Fig. 2 (verification feedback cost across theory/computation/experiment). It uses the PNG icons in `figures/`.
 - `fig_surf.tex`: retired (surfing/climbing figure). Kept on disk but not input.
@@ -37,7 +37,7 @@ The project uses git with a **public** remote (`github.com/wangleiphy/nsr-perspe
 - **Tone:** journal register. The domestic-model discussion is deliberately measured ("currently trail the frontier on research-level tasks"), with no polemical phrasing.
 - **Fixed terminology:** the loop stations are always propose → act → verify → reflect (abstract, caption, text and figure must agree). "Outer loop" means only science ↔ foundation models. "Nature" is capitalized. Write "machine-learning force fields". The key term is "verification feedback cost".
 - **Style choices:** no displayed equations (only inline `N~B/c`). Figures are kept minimal, and captions stay short.
-- **Time-sensitive claims** (e.g. Riemann hypothesis status, the openai/math manuscript count "roughly 720") should be rechecked before submission.
+- **Time-sensitive claims** (e.g. Riemann hypothesis status, the openai/math manuscript count, now "more than 700" (748 on 2026-12-15)) should be rechecked before submission.
 
 ## Source material
 

@@ -238,3 +238,74 @@ Files: `main.tex`, `refs.bib`, `fig_feedback.tex` (Fig. 1), `fig_surf.tex` (Fig.
 - Forward references ("below") are now numbered cross-references (Section 2.4, Section 3.1).
   "The rest of this Perspective follows the cost axis" → "This section follows ...".
 - Fig. 1 caption title shortened to "The discovery loop" so it no longer repeats heading 1.1.
+
+## v0.25 (2026-12-15): abstract rewrite and simplification pass
+- Abstract rewritten in the coauthor's order: two ingredients → loop = scientific loop → verification feedback cost
+  → math first (proof checker, bits) → physics harder (Nature as verifier) → two kinds of progress → industrialization
+  → trajectories feed foundation models → physicists define the loops. "Physics" is now named explicitly; "impossible to
+  multiply with more compute" weakened to "not easily scaled up with compute"; "methodological progress" replaced by
+  "new tools for physics research, whether built by humans or by AI". The "who builds that engine" clause was dropped.
+- Repetition removed: "model sets the ceiling" kept only in §3.1 (forward ref from §1.1 dropped); the "define loops
+  rather than run them" skills list cut from the end of §3.2 (said in §4); §1.1 no longer restates the two ingredients.
+- N~B/c paragraph moved from §1.1 to open §1.2 (Verification feedback cost), together with Fig. 2.
+- Cut: Bayesian prior/likelihood sentence (§1.2), variational free-energy and LLM-recipe analogy (§2.2), Karpathy/AlphaEvolve
+  range sentence (§1.1), "not three separate topics" (§1.3, compressed), "no common library" sentence and duplicate
+  chiasmus (§2.4), agent/deterministic-code division of labour (§2.3), Navier–Stokes multi-agent opportunity (§3.1).
+- Moved: Vakil GRH anecdote §2.1 → §3.2 (evaluation bottleneck); reward-hacking caveat §2.3 → §2.4 (approximation chain);
+  consent/provenance/credit for trajectories §3.1 → §4 policy list.
+- §2.4 split into paragraphs; §3.1 geography + catch-up + trajectory-collection paragraphs merged into one.
+- Body ~3,760 → ~3,350 words (incl. figure environments). Clean build, no undefined refs.
+
+## v0.26 (2026-12-15): co-authors, acknowledgement, multi-agent de-emphasis
+- Authors: Lei Wang (IOP CAS), Yong Xu (Tsinghua), Hongjun Xiang and Xingao Gong (Fudan). Affiliation strings taken verbatim
+  from primary sources: Xu from arXiv:2601.02938 (DeepH-pack, Jan 2026); Xiang and Gong from arXiv:2504.19586 (both list the
+  same Fudan affiliation). Gong's term as GTIIT president ended July 2026 (thepaper.cn), so only Fudan is listed.
+  Wang: IOP CAS, Beijing 100190 (CV.tex). Corresponding author and COI statement removed (v0.28, per user).
+- Acknowledgement: 463rd NSFC Shuangqing Forum "AI时代的物理学" (Shanghai; NSFC page dated 2026-10-30). English title
+  "Physics in the Age of AI" is our translation. Funding statement removed from the TODO; add if required.
+- "I" → "we"; Fig. 2 caption "author's slides" → "a talk by L.W.".
+- Multi-agent de-emphasis: dropped the "10,000 concurrent agents" quote (§1 intro), "thousands of agents in parallel" (§2.1),
+  "ten thousand agents" → "ten thousand proofs" (§2.4), "thousands of agents" → "thousands of loops running at once" (§3).
+
+## v0.27 (2026-12-15): flattened to five sections
+- Subsections removed. Body follows the abstract's argument: 1 The discovery loop → 2 Verification feedback cost →
+  3 Shortening and opening loops → 4 Industrialization → 5 What remains for physicists. All \ref{sec:…} forward
+  references are gone.
+- Moves: objective/closing-frequency sentences → end of §1 (bridge to §2); nested loops placed right after the
+  three-mode description; math paragraph (proof assistant as referee) → §2; "why physics is not mathematics" → end of §2,
+  ending on "physics must acquire cheaper, machine-checkable verifiers", which opens §3; formalization/Haldane → §3 as the
+  theory lever; AlphaEvolve/autoresearch → start of the §3 computation paragraph; piecewise-industrialization sentences →
+  §4; "New bottlenecks" + "Outlook" merged into §5.
+- Small trims: "the lesson is that an agent works ... through its acceptance criteria" (redundant with the next sentence),
+  "It supplies a reference against which candidate answers can be scored for the first time".
+- Key points: bits-to-atoms folded into the cost point; third point is now Industrialization.
+
+## v0.28 (2026-12-15)
+- Removed the corresponding-author line and the Conflict of interest section, per user.
+
+## v0.29 (2026-12-15): reference audit
+Every cited entry re-checked against a primary source (arXiv API, Crossref, or the web page itself) for metadata AND for
+whether it supports the sentence that cites it.
+- Rendering: unsrtnat ignores `eprint`, so arXiv entries printed no identifier. Added
+  `howpublished = {\href{https://arxiv.org/abs/ID}{arXiv:ID}}` to all nine arXiv @misc entries; `\doi` redefined in the
+  preamble so DOIs are clickable.
+- Metadata fixes: Castelvecchi → Nature 660, 13–14 (Crossref); LeanRH author → "Lean FRO and Mathlib Initiative" (the
+  joint statement's signatories); Liu2026Gold → page carries no byline, so attributed to the "It from Computing group,
+  HKUST(Guangzhou)", dated 7 Aug 2026; HamGNN's stale arXiv note dropped (arXiv title differs from the journal title).
+- Claim fixes:
+  - openai/math README now says 748 manuscripts / ~4,000 problems → "more than 700".
+  - Navier–Stokes: the Lean formalization took a further 17 h → "in about 88 hours and then formalized in Lean".
+  - "proof assistant as referee for every lemma" cited Nature news, which never mentions Lean → reworded, now cites
+    OpenAI2026NS + LeanRH2026.
+  - Riemann "extremely complicated, long time to digest" was not supported by the Nature text we could read → replaced by
+    Alpöge's own words ("incredibly long", presented "before having mastered" its mathematics), citing Alpoge2026Remark.
+  - Haldane/area law: AreaLaw2D was produced by agent tooling directed by humans, so "human researchers ... formalized
+    both" was wrong → "Both have since been formalized in Lean, and human researchers have checked and digested the
+    Haldane-gap proof".
+  - Summer school: the blog does not say "open problems in quantum many-body physics" or "within days" → reworded to
+    what it says (experts reviewing late into the night could not reliably pick the best of 84 submissions).
+- Removed citations (entries kept in refs.bib): DiscoveryLoop (a company homepage; the term needs no citation) and
+  Vakil2026GRH (a hurried blog announcement of a third party's unchecked GRH proof; the sentence was a tangent to the
+  evaluation-bottleneck point). 24 references remain.
+- Not changed but noted: DeepH (Xu) and HamGNN (Xiang, Gong) are now co-author self-citations; they are the canonical
+  references for deep-learning Hamiltonians, so they stay.
