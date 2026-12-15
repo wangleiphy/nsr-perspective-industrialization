@@ -309,3 +309,107 @@ whether it supports the sentence that cites it.
   evaluation-bottleneck point). 24 references remain.
 - Not changed but noted: DeepH (Xu) and HamGNN (Xiang, Gong) are now co-author self-citations; they are the canonical
   references for deep-learning Hamiltonians, so they stay.
+
+## v0.30 (2026-12-15): clarity pass, per user
+User feedback: too many unclear referents ("its theory", "the two", "put them into the loop"); claims made before the
+thing is explained (e.g. "agentic loop is the scientific loop" stated before the loop was described); fragmented
+sentences. Kept the user's own edits ("the proposed solution(s)", "AI agent", the "two ingredients" sentence moved after
+the opening examples, "not immutable to the wave" → "not immune to this wave").
+- Rule applied throughout: name the noun instead of it/its/they/the two; define before claiming; one point per
+  paragraph, topic sentence first.
+- Abstract: the loop is spelled out (model proposes, tool acts, verifier checks, agent reflects) before it is equated
+  with the scientific method; "Its theory, computation and experiment" → "Theoretical, computational and experimental
+  physics verify their results at increasing cost"; new tools "lower this cost in two ways".
+- §1: two ingredients → what an agent is → the four stations with examples → each station is a step of the scientific
+  method → therefore the agentic loop is the scientific loop → "discovery loop". Memory paragraph rewritten to say
+  what improves (the loop, via the context) and why.
+- §2: c is now formally named the verification feedback cost where B/c is introduced. The "rewards in bits / agreement
+  with Nature" sentence moved from the nested-loops paragraph to the verifier paragraph where it belongs. Amdahl
+  sentence now says which stage is slowest. Approximation-chain paragraph opens with what the chain is for.
+- §3–§5: referents made explicit; Haldane paragraph split into evidence and its meaning; learned-models-as-rewards
+  split from the amortization paragraph; no content, numbers or citations changed.
+- User edits (v0.30b): "proposing research-level ideas widely", "judge them quickly", "The agentic loop is what
+  combines the two ingredients"; "second new bottleneck" → "second bottleneck". Because the user's edit removed the
+  sentence defining "agent", the next sentence now reads "In this loop, an AI agent, that is, a language model equipped
+  with tools, memory and feedback, works in four steps (Fig. 1)".
+- Added ReAct (Yao et al., arXiv:2210.03629; authors/title checked on the arXiv API, v3 comment says ICLR camera-ready;
+  the ICLR year could not be confirmed from a primary source because OpenReview/DBLP block scripted access, so it is
+  cited as arXiv). Cited where the agentic loop is introduced. 25 references.
+
+## v0.31 (2026-12-15): four sections, per user
+User commented out the "Verification feedback cost" heading (its content now ends §1) and renamed §3 to
+"Industrialization of scientific research". Per user, "Shortening and opening loops" is no longer a section; it is
+now a point inside "What remains for physicists". Structure: 1 The discovery loop → 2 Industrialization of scientific
+research → 3 What remains for physicists (evaluation, understanding, define loops → tools that shorten/open loops:
+theory, computation, experiment, apparatus → practical choices → close).
+- Bridge: "Physicists pose problems worth solving, build verifiers worth trusting, and understand the answers.
+  Physicists also build the tools that make loops cheaper or create new ones." then "These tools, whether a new
+  algorithm, ... act on verification feedback cost in one of two ways."
+- Fixed references broken by the move: §1 no longer says "the subject of the next section"; §2 says "every loop that
+  is made cheaper, or newly created" (shorten/open not yet defined there); "These priorities translate" → "Defining
+  loops in this sense translates".
+- Open: the abstract still presents the tools before industrialization; the body now does the reverse.
+
+## v0.32 (2026-12-15): tighter §3, abstract in paper order, per user
+- §3 "What remains for physicists": nine paragraphs → six, each one point: (1) new bottlenecks (evaluation and
+  understanding merged); (2) what physicists do: define loops, and build tools that shorten or open them (the
+  "sum over verifiers" sentence replaced by "Shortening a loop buys more laps from the same budget; opening a loop adds a
+  verifier that was not there before"); (3) theory (two Haldane paragraphs → one; the area-law "tensor networks knew it"
+  aside dropped); (4) computation (amortization and reward-function paragraphs merged); (5) experiment (autonomous labs,
+  qubit skills, AIMS and the measurement/inference discipline merged; "task-specific automation so far" dropped);
+  (6) practical choices, now holding the B/c turnaround sentence (week → day ≈ 7× budget) next to the facility
+  recommendation it supports; then the closing paragraph. No citations dropped (25).
+- Abstract reordered to follow the paper: math and the two ingredients → discovery loop and verification feedback cost
+  → physics is harder → industrialization (engine: foundation models; data: trajectories) → what remains for physicists
+  (pose problems, build verifiers and the tools that shorten or open loops, understand answers). Tool examples (force
+  fields, autonomous labs, formalisms, apparatus) removed from the abstract; they are in §3.
+- Key points: fourth bullet "What remains for physicists" added; tools moved out of the Industrialization bullet.
+- Word count: abstract ≈235, §3 ≈1,130 (was ≈1,600), body ≈3,000.
+
+## v0.33 (2026-12-15): §3 = three tasks, per user
+User: no "new bottleneck" framing; §3 should follow naturally from industrialization as (1) accelerate feedback,
+(2) new means of exploration, (3) understanding. Theory/computation/experiment are not "what physicists do"; they belong
+where the loop or industrialization is discussed. Abstract may keep the tool examples.
+- §2 "Industrialization of scientific research": definition paragraph now ends "it takes a different form in theory,
+  computation and experiment", followed by one paragraph each (theory: formal verification, Haldane/area law;
+  computation: amortized verifiers, force fields, DeepH/HamGNN, learned models as rewards; experiment: autonomous labs,
+  qubit skills with acceptance criteria, "islands" sentence). Then engine, outer loop, geography. The trajectory
+  consent/provenance/credit clause moved into the geography paragraph's "concrete first step".
+- §3 "What remains for physicists": intro (define, not run, loops; posing problems is the central act; three tasks) →
+  (1) accelerate feedback = shorten loops (B/c turnaround argument, facility and investment recommendations) →
+  (2) new means of exploration = open loops (force field beyond first-principles scales, AIMS, measurement vs inference,
+  value new algorithms/apparatus for the signals they create) → (3) understand the answers (Riemann/Alpöge, Krenn,
+  summer-school evaluation, education, "Thinking can be outsourced; understanding cannot.") → closing.
+- Abstract ends with the three tasks, with the tool examples restored for (1) and (2). Key point 4 matches.
+- Words: abstract ≈270, §1 ≈1,260, §2 ≈1,100, §3 ≈650.
+
+## v0.34 (2026-12-15): three sections built on three key points, per user
+User: key points 4 → 3, and the whole paper and abstract follow them: (1) The discovery loop, (2) Industrialization
+of scientific research, (3) Much remains for physicists. Smooth the logic, no back-and-forth, figures in the right
+place, cut side details ruthlessly, keep the China-model paragraph and the math-vs-physics comparison.
+- Key points: three bullets, matching the three section titles. User's "The discovery loop" wording kept.
+- Abstract: same three-part order; industrialization sentence now includes parallel/at scale, the engine, and the
+  trajectories; "Physics will be industrialized piece by piece, in the order of verification feedback cost"; then
+  "Much remains for physicists" + three tasks with tool examples.
+- §1 The discovery loop: events → Fig. 1 → two ingredients, the loop, = scientific loop (memory/skills folded into the
+  reflect step; the separate memory paragraph deleted) → B/c and verification feedback cost → why mathematics came first
+  (math vs physics verifiers merged into one paragraph) → Fig. 2 → theory/computation/experiment as nested loops at
+  increasing cost (Amdahl) → trust: approximation chain + strongly correlated + "physics must acquire cheaper,
+  machine-checkable verifiers" (two paragraphs merged), which hands over to §2.
+- §2 Industrialization: definition + piecewise in order of cost → theory → computation (the surrogate-exploitation
+  caveat moved here from §1, one sentence) → experiment (autonomous labs as factories moved here from the definition
+  paragraph) → engine + trajectories + outer loop merged into one paragraph → geography (kept in full).
+- §3 renamed "Much remains for physicists"; opening no longer asks "what is left?".
+- Deleted as side details: shuffled-feedback control (Wainrib still cited for the capability threshold), "scarcity
+  inversion" phrase (DeBardeleben still cited), AlphaEvolve/autoresearch program-search sentence, Isogawa
+  measurement-vs-inference sentence, autonomous-lab nesting example in §1, the "Haldane was right in 1983" shrug,
+  "Agents have so far learned from rewards in bits" sentence, the summary list of the approximation chain beyond DFT/MLFF.
+  Uncited but kept in refs.bib: Novikov2025AlphaEvolve, Karpathy2026Autoresearch, Isogawa2026NV. 22 references cited.
+- Words: abstract ≈275, §1 ≈880, §2 ≈1,010, §3 ≈600, body ≈2,500 (was ≈3,000). Figures float onto the page of their
+  first reference (Fig. 1 p2, Fig. 2 p3).
+- v0.34b, per user ("bits to atoms" is important): restored explicitly in three places. §1 Fig. 2 paragraph: theory,
+  computation and experiment close loops at increasing cost, "moving from bits to atoms". §1 math-vs-physics paragraph:
+  restored "Agents have so far learned mostly from rewards that live in bits ... Agreement with Nature, a reward that
+  lives in atoms, is far more demanding." §2: physics industrialized "in the order of verification feedback cost ...,
+  from bits to atoms". Abstract ("entirely in bits"), key point 1 and the closing paragraph already carried it.
+  Abstract: "Physics will be industrialized piece by piece, in the order of verification feedback cost, from bits to atoms."
