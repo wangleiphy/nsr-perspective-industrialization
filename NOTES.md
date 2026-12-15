@@ -515,3 +515,14 @@ the cost of feedback from Nature, create new means to probe Nature, understand N
   that were hard to parse (NS/Lean gloss, MLFF growth, reward functions, task-2 shorten/open, understanding/insight,
   Riemann, summer school, outer loop). Remaining long sentences are parallel lists (scientific-method mapping,
   nested loops, three things physicists attend to).
+
+## v0.40 (2026-12-15): hidden experimental outcomes as verifiers (GitHub issue #1), acknowledgements
+- §3 task 1: experiments already done can serve as verifiers if their outcomes are withheld from publication; agents
+  are tested against them in parallel at no further experimental cost. Cites Science Prediction Universe
+  (arXiv:2611.15049, 36 authors, verified on the arXiv API): agents agreed far more with one another than with the
+  measurements (0.52 vs 0.33 in the abstract; that analysis is on the public tasks, so the text says "hidden
+  experimental outcomes", not "unpublished"). Suggested in issue #1.
+- Not used from issue #1: IFP "Benchmarking for Breakthroughs" (dated 2025-08-11, not 2025-10); ARIA "Scaling Trust"
+  (about trust infrastructure for agents via cryptography and secure hardware, not physics verification);
+  Playground Platform / DeltaScience (optional for "open benchmarks"; not added).
+- Acknowledgements: thank Shigang Ou and Di Luo for discussions (per user). Typo "reseach" fixed in the ending.
