@@ -741,3 +741,40 @@ the cost of feedback from Nature, create new means to probe Nature, understand N
   laboratories can be industrialized now."
 - §3 task 1 split in two: shortening loops (instruments, learned models, B/c, turnaround) | past experiments as
   verifiers (SPU, training, investment). Stray blank lines removed. Backup: scratchpad main_before_v053.tex.
+
+## v0.54 (2026-12-16): authoritative citation for the scientific method; user's key points
+- §1: the loop ↔ scientific method mapping now rests on Feynman, The Character of Physical Law, ch. 7 "Seeking New
+  Laws": "First we guess it. Then we compute the consequences of the guess ... Then we compare the result of the
+  computation to nature, with experiment or experience ... If it disagrees with experiment it is wrong." (verified
+  against the MIT Press text). Text: "Feynman described the scientific method in three steps: first guess a law, then
+  compute its consequences, and then compare the result with experiment. ``If it disagrees with experiment it is
+  wrong'' [ch. 7]. The discovery loop follows the same steps: proposing is guessing, executing is computing or
+  experimenting, verifying is comparing the result with Nature, and reflecting is revising the guess." The §3 Feynman
+  quotes now cite ch. 2; the bib note no longer names a single chapter.
+- User's new key points kept ("The AI discovery loop ... an automated scientific method at work"; industrialization
+  "piece by piece"); typos fixed ("startig where verification are" → "starting where verification is"; "they" →
+  "loops"). Abstract "for centuries, automated" → "for centuries, now automated". Fig. 1 caption title by user.
+- "Give formal work to the machine and pay more attention to reality" (key point 3) is mirrored in §3 paragraph 1
+  ("Physicists can give these parts to the machine and pay more attention to reality: ...") and paragraph 2 ("Giving
+  formal work to the machine ..."); the abstract does not state it.
+
+## v0.55 (2026-12-16): reference audit; Fig. 1 as automated scientific method; definition of "scientific method"
+- Reference audit (24 cited): every DOI entry re-checked on Crossref (title, journal, volume, pages, year, authors) and
+  every arXiv entry on the arXiv API; all match. Web sources (OpenAI NS post, openai/math, alpo.ge remark, Lean blog,
+  AxiomMath/AreaLaw2D) return HTTP 200. Xie2022NCT: Crossref lists online publication 2024-03-21 for J. Mach. Learn.
+  vol. 1 (DOI registered 2022); kept 2022 per vol. and CV. MACE-MP: no journal version found; arXiv kept. Every
+  citation supports a specific claim; none dropped.
+- Claims checked against sources, two fixed (Xu2026Vibe abstract): "four to five times faster than human experts" →
+  "than manual calibration" (abstract: 4–5× over manual calibration); "decision logic transferred directly to new
+  devices" → "transferred to new processors, with only minor adaptation of low-level scripts".
+- Definition, per user ("scientific method" not properly defined): §1 now says "By the scientific method we mean the
+  cycle of conjecture and test by which physics finds new laws. Feynman described it in three steps ... A guess that
+  fails is revised and tested again, so the method is itself a loop. The discovery loop has the same steps (Fig. 1):
+  proposing is guessing, executing is computing the consequences or performing the experiment, verifying is comparing
+  the result with Nature, and reflecting is revising the guess."
+- Fig. 1, per user: each box gains a grey italic scientific-method label (guess a law / compute consequences / compare
+  with experiment / revise the guess); centre reads "AI discovery loop = automated scientific method"; radius 3.0 →
+  3.7 to avoid overlap. Caption says the grey labels follow Feynman (ch. 7). Backups: scratchpad
+  fig_loop_before_v055.tex, main_before_v055.tex.
+- v0.55b, per user ("too much"): Fig. 1 grey scientific-method labels removed; centre now reads only "automated scientific method"; radius back to 3.0; caption sentence on the grey labels removed. The definition and Feynman citation stay in §1.
+- v0.55c, per user: Fig. 1 centre reads as one sentence, "AI discovery loop is automated scientific method".

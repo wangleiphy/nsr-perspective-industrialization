@@ -70,7 +70,7 @@ verification against Nature can be expensive and noisy. Industrializing
 physics research with AI will therefore be more challenging than
 industrializing mathematics. We argue that it will nevertheless happen,
 because the AI-powered discovery loop is nothing but the scientific method
-that has driven physics for centuries. Industrializing discovery in physics calls for two efforts from
+that has driven physics for centuries, now automated. Industrializing discovery in physics calls for two efforts from
 physicists. The first is to relentlessly reduce the cost and latency of
 collecting feedback from Nature. Besides high-throughput autonomous
 laboratories, efficient and accurate computational approaches,
@@ -90,14 +90,12 @@ industrialization of physics research
 \medskip
 \noindent\textbf{Key points}
 \begin{itemize}
-  \item \textbf{The discovery loop.} The discovery loop of a foundation model
-  and its verifiers is, at its core, the loop of the scientific method.
-  \item \textbf{Industrialization of physics research.} Where loops are
-  cheap and standardized, research runs at scale, driven by foundation models. After
-  mathematics, physics will be industrialized piece by piece, wherever verification becomes cheap; experiments are typically just the most
-  expensive loops.
-  \item \textbf{What remains for physicists.} Give formal work to the
-  machine and pay more attention to reality: relentlessly reduce the cost and
+  \item \textbf{The AI discovery loop.} An AI foundation model
+  and verifiers form a discovery loop. At its core, this is an automated scientific method at work.
+  \item \textbf{Industrialization of physics research.} Physics research will be industrialized piece by piece, starting where verification is cheap and standardized, so that loops can
+  run at scale.
+  \item \textbf{What remains for physicists.} Give up formal work to the
+  machine and focus on reality. Relentlessly reduce the cost and
   latency of feedback from Nature, and, guided by human understanding, create
   new means of probing and simulating Nature.
 \end{itemize}
@@ -121,10 +119,12 @@ independently checked.
 \begin{figure}[t]
   \centering
   \resizebox{0.5\textwidth}{!}{\input{fig_loop.tex}}
-  \caption{\textbf{The discovery loop.} An agent built on a foundation model
-  proposes a plan and executes it by computing or measuring. A verifier (a
-  proof checker, a simulation or Nature) judges the result. Reflecting on the
-  verdict, the agent revises the plan, and the loop repeats. The cost per lap, $c$, sets the pace.}
+  \caption{\textbf{The AI discovery loop as an automated scientific method.}
+  An agent built on a foundation model proposes a plan and executes it by
+  computing or measuring. A verifier (a proof checker, a simulation or Nature)
+  judges the result. Reflecting on the verdict, the agent revises the plan, and
+  the loop repeats. The cost per lap, $c$, sets the
+  pace.}
   \label{fig:loop}
 \end{figure}
 
@@ -135,9 +135,16 @@ A foundation model equipped with tools, which we call an agent, proposes a
 plan, such as a proof strategy, a calculation or an experiment. The agent
 executes the plan by computing or measuring. A verifier judges the result and
 returns a verdict. The agent then reflects on the verdict, revises the plan
-and proposes again. Each step of this loop is a
-familiar step of the scientific method: proposing is forming a hypothesis,
-executing is computing or experimenting, verifying is comparing the result with expectation, and reflecting is revising one's understanding. The loop is
+and proposes again. By the scientific method we mean
+the cycle of conjecture and test by which physics finds new laws. Feynman
+described it in three steps: first guess a law, then compute its
+consequences, and then compare the result with experiment. ``If it disagrees
+with experiment it is wrong''~\cite[ch.~7]{Feynman1965Character}. A guess
+that fails is revised and tested again, so the method is itself a loop. The
+discovery loop has the same steps (Fig.~\ref{fig:loop}): proposing is
+guessing, executing is computing the consequences or performing the
+experiment, verifying is comparing the result with Nature, and reflecting is
+revising the guess. The loop is
 therefore not merely similar to the scientific method; it \emph{is} the
 scientific method. We call it the \emph{discovery loop}.
 
@@ -251,11 +258,12 @@ couple experiments and computational predictions in a self-driving
 cycle~\cite{Liang2025AMASE}. General-purpose agents now also operate the
 instruments of physics directly. An AI agent calibrated 108 of the 112 qubits
 of a superconducting processor in 4.7 hours, four to five times faster than
-human experts~\cite{Xu2026Vibe}. In that work, the know-how of expert
+manual calibration~\cite{Xu2026Vibe}. In that work, the know-how of expert
 experimentalists, much of it never written down, was
 turned into reusable skills: decision trees that package measurement commands
-together with quantitative acceptance criteria. Once encoded this way, the
-decision logic transferred directly to new devices~\cite{Xu2026Vibe}. An experiment thus becomes
+together with quantitative acceptance criteria. Once encoded this way, the decision logic
+transferred to new processors, with only minor adaptation of low-level
+scripts~\cite{Xu2026Vibe}. An experiment thus becomes
 automatable not when a robot is attached to it, but when success is defined
 precisely at every step. Experimental loops that run through
 standardized instruments and autonomous laboratories can be industrialized
@@ -287,7 +295,7 @@ mathematics, and mathematics is not physics. One helps the other. But in
 physics you have to have an understanding of the connection of words with the
 real world.'' A mathematician can reason without knowing what the symbols
 mean, whereas a physicist must in the end translate a result ``into the blocks
-of copper and glass'' of an experiment~\cite{Feynman1965Character}. It matters even more now because machines have begun to take over the side that Feynman assigned to
+of copper and glass'' of an experiment~\cite[ch.~2]{Feynman1965Character}. It matters even more now because machines have begun to take over the side that Feynman assigned to
 mathematics: formal reasoning that can be checked. Every branch of physics has
 such formal parts, whether derivations in theory, code in computation, or
 instrument control and data analysis in experiment. Physicists can give these

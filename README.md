@@ -10,14 +10,13 @@ A Perspective for *National Science Review*, by Lei Wang, Yong Xu, Hongjun Xiang
 
 ## Key points
 
-- **The discovery loop.** The discovery loop of a foundation model and its verifiers is, at its core, the loop of the
-  scientific method.
-- **Industrialization of physics research.** Where loops are cheap and standardized, research runs at scale, driven by
-  foundation models. After mathematics, physics will be industrialized piece by piece, wherever verification becomes
-  cheap; experiments are typically just the most expensive loops.
-- **What remains for physicists.** Give formal work to the machine and pay more attention to reality: relentlessly
-  reduce the cost and latency of feedback from Nature, and, guided by human understanding, create new means of probing
-  and simulating Nature.
+- **The AI discovery loop.** An AI foundation model and verifiers form a discovery loop. At its core, this is an
+  automated scientific method at work.
+- **Industrialization of physics research.** Physics research will be industrialized piece by piece, starting where
+  verification is cheap and standardized, so that loops can run at scale.
+- **What remains for physicists.** Give up formal work to the machine and focus on reality. Relentlessly reduce the
+  cost and latency of feedback from Nature, and, guided by human understanding, create new means of probing and
+  simulating Nature.
 
 ## Files
 
