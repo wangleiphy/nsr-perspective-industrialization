@@ -1,4 +1,4 @@
-# Industrializing the Discovery in Physics
+# Industrialization of Discovery in Physics
 
 ![How AI industrializes physics research: theory, computation and experiment as islands of increasing height, with waves of AI capability rising around them](figures/cover.jpg)
 
@@ -10,13 +10,14 @@ A Perspective for *National Science Review*, by Lei Wang, Yong Xu, Hongjun Xiang
 
 ## Key points
 
-- **The discovery loop.** The agentic loop of a foundation model and its verifiers is nothing but the loop of the
+- **The discovery loop.** The discovery loop of a foundation model and its verifiers is, at its core, the loop of the
   scientific method.
-- **Industrialization of scientific research.** Where loops are cheap and standardized, research runs at scale,
-  driven by foundation models for science. After mathematics, physics research will be industrialized piece by piece,
-  wherever its loops become cheap; experiments are typically just the most expensive loops.
-- **What remains for physicists.** Give formal work to the machine and attend to reality: accelerate feedback from
-  Nature and reduce its cost, create new means of probing Nature, and understand Nature.
+- **Industrialization of physics research.** Where loops are cheap and standardized, research runs at scale, driven by
+  foundation models. After mathematics, physics will be industrialized piece by piece, wherever verification becomes
+  cheap; experiments are typically just the most expensive loops.
+- **What remains for physicists.** Give formal work to the machine and pay more attention to reality: relentlessly
+  reduce the cost and latency of feedback from Nature, and, guided by human understanding, create new means of probing
+  and simulating Nature.
 
 ## Files
 

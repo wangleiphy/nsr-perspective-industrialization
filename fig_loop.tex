@@ -1,6 +1,6 @@
 % Figure: the discovery loop, drawn in the spirit of the DMFT self-consistency-loop diagrams:
 % a single thick circle with four high-level boxes on it.
-% Circulation is clockwise: propose (bottom) -> act (left) -> verify (top) -> reflect (right).
+% Circulation is clockwise: propose (bottom) -> execute (left) -> verify (top) -> reflect (right).
 \begin{tikzpicture}[x=1cm,y=1cm,
     box/.style={draw=#1,line width=1.4pt,rounded corners=5pt,fill=white,align=center,
                 inner sep=5pt,font=\small},
@@ -15,10 +15,10 @@
   \draw[lp] (-25:\R) arc[start angle=-25, end angle=-65, radius=\R];
 
   % the four stations
-  \node[box=agentred] (ver) at (90:\R)  {\textbf{Verification}\\[-1pt]{\footnotesize proof checker,}\\[-2pt]{\footnotesize simulation, Nature}};
-  \node[box=gray!60]  (ctx) at (0:\R)   {\textbf{Reflect}\\[-1pt]{\footnotesize update skills,}\\[-2pt]{\footnotesize memory}};
-  \node[box=expcol]   (fm)  at (-90:\R) {\textbf{Foundation model}\\[-1pt]{\footnotesize reason, propose}};
-  \node[box=compcol]  (act) at (180:\R) {\textbf{Act}\\[-1pt]{\footnotesize compute, measure}};
+  \node[box=agentred] (ver) at (90:\R)  {\textbf{Verify}\\[-1pt]{\footnotesize proof checker,}\\[-2pt]{\footnotesize simulation, Nature}};
+  \node[box=gray!60]  (ctx) at (0:\R)   {\textbf{Reflect}\\[-1pt]{\footnotesize revise the plan}};
+  \node[box=expcol]   (fm)  at (-90:\R) {\textbf{Propose}\\[-1pt]{\footnotesize foundation model}};
+  \node[box=compcol]  (act) at (180:\R) {\textbf{Execute}\\[-1pt]{\footnotesize compute, measure}};
 
   % centre
   \node[font=\itshape,text=gray!35!black] at (0,0.22) {discovery loop};

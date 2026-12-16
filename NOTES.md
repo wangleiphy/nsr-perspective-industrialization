@@ -526,3 +526,218 @@ the cost of feedback from Nature, create new means to probe Nature, understand N
   (about trust infrastructure for agents via cryptography and secure hardware, not physics verification);
   Playground Platform / DeltaScience (optional for "open benchmarks"; not added).
 - Acknowledgements: thank Shigang Ou and Di Luo for discussions (per user). Typo "reseach" fixed in the ending.
+
+## v0.41 (2026-12-15): user's abstract rewrite + review of an external body edit (agy)
+- Abstract: the user's new four-paragraph structure (mathematics industrialized; two ingredients + discovery loop →
+  speed set by model capability and verification cost, industrialization, math first → physics differs (Nature),
+  harder but will happen because the discovery loop is the scientific method → three things physicists do, ending
+  bits → atoms). Cleaned: typos, the "[describe react]" placeholder filled with the loop steps, "Believe it or not"
+  dropped, "thousands of years" → "centuries", fragments joined, "still" removed from understanding, terms aligned
+  ("foundation models", "with certainty, entirely in bits"); the three tasks as First/Second/Third.
+- Kept from the body edit: title "Industrializing Discovery in Physics" (README, CLAUDE.md synced), "a verdict from an
+  experiment", \label{sec:industrialization}, small polish.
+- Reverted or fixed in the body edit: math "experimental science because formal verification separated proof from
+  understanding" (new contestable claim) → because-clause dropped; AIMS now matches the arXiv abstract ("a stripe
+  phase that classical theory predicts should melt first in fact survived longest"); SPU back to "withheld from
+  publication"; Alpöge tense ("calls ... acknowledges", matches his remark); "typically" restored; key point 2
+  "stage" → "loops"; "it" → "Nature" in key point 3 and the §3 task list; "islands" → "standardized loops"; em
+  dashes removed ("how many times and how fast" reverted to "how often").
+- China text stays in §3 before the ending (where the body edit moved it) but is merged into one paragraph with a new
+  topic sentence ("Industrialization also raises a question of who takes part"), short sentences, the outer-loop
+  cross-reference, "the verifiers, the other ingredient of the loop, are theirs to build" (replaces "verification is
+  half of the loop"), and "model developers" restored among the coordinators.
+- v0.41b, per user: the opening "Mathematics has entered an era of industrialization" needed support → added "AI
+  systems now write mathematical papers by the hundreds, and their proofs of long-standing problems are checked by
+  computer within days" (OpenAIMath >700 manuscripts; NS proof formalized in Lean; Riemann certified within a day).
+  "research-level reasoning" undersold the models → "foundation models capable of solving open research problems".
+- v0.41c, per user: the four stations named explicitly in the abstract ("a discovery loop of four steps: propose a
+  hypothesis, act on it with tools, verify the outcome, and reflect on the verdict before proposing again"), the
+  verbs italicized to match Fig. 1; "hypothesis" ties the loop to the scientific method of paragraph 3.
+
+## v0.42 (2026-12-16): abstract polished from the user's own rewrite
+- User's content and order kept (math industrialized at scale by frontier labs → two ingredients, models matching and
+  sometimes surpassing human experts → four-step loop → as models grow more capable, speed set by verification cost;
+  math first, in silico → physics: Nature, harder, will happen because the loop is the scientific method → three
+  things: cheaper/faster feedback (autonomous labs; MLFF and ML Hamiltonians as signals), new means of probing,
+  develop theory (understanding) → bits to atoms). Polished grammar, spelling and flow only.
+- "reaching and even surpassing human intelligence" → "whose reasoning matches and sometimes surpasses that of human
+  experts" (scoped claim); "for millennia" → "for centuries". User's pre-polish draft saved in the scratchpad
+  (main_user_abs_v042.tex).
+- v0.42b, per user: loop sentence in the abstract set in the mathematical context it illustrates ("proposes a
+  conjecture or a proof strategy, acts on it by writing a proof, verifies the proof with a proof checker, and
+  reflects on the result before trying again"); the four verbs stay propose/act/verify/reflect.
+
+## v0.43 (2026-12-16): loop steps renamed; abstract polished from the user's second rewrite
+- Loop stations are now propose → execute → verify → reflect everywhere (user's abstract wording): Fig. 1 box "Act" →
+  "Execute", caption and §1 ("A tool executes the proposal", "executing is computing or experimenting"), CLAUDE.md
+  fixed-terminology rule updated.
+- Abstract (one paragraph, user's structure and words kept; their pre-polish draft in the scratchpad,
+  main_user_abs_v043.tex). Filled the user's bracketed requests: "Empowering" → "Accelerating the discovery loop in
+  physics calls for three efforts from physicists"; third effort now says what theory gives ("The understanding that
+  theory provides suggests new ways to probe Nature and new shortcuts for collecting its signals"), tying it back to
+  efforts 1 and 2; connecting close: "Through these three efforts, physicists will carry industrialization from
+  mathematics to physics, and with it the impact of AI from bits to atoms." Also: "On the other hand" → "by
+  contrast"; "Last but not least" → "Finally"; "such as machine-learning force fields" → "simulations, such as those
+  based on machine-learning force fields and Hamiltonians"; typos fixed.
+- v0.44, user's third abstract rewrite: two efforts from physicists (cheaper/faster feedback from Nature; new means of
+  probing and simulating Nature), with human understanding as what both rest on rather than a third task; "Industrializing
+  discovery in physics" echoes the title; close: "the industrialization of discovery in physics will carry the impact
+  of AI from the world of bits to the world of atoms". Polished; filled "[avoid word repeating]": understanding
+  "suggests what to measure next and when a cheaper calculation can stand in for an experiment" (no second "probe",
+  "Nature", "signals"; matches §3 task 3). User draft: scratchpad main_user_abs_v044.tex.
+- Open: key point 3 and §3 still list three tasks (understanding as the third); §3 already says understanding drives
+  the other two, so compatible, but wording differs from the abstract.
+- v0.45, user edit + polish: "medicusouly" → "systematically"; user's "[out of ... find better word]" filled as
+  "because it lies outside the loop: it decides which loops are worth running" (echoes the closing line of the paper,
+  "which parts of our work were the loop, and which were the reason for running it"). User draft: scratchpad
+  main_user_abs_v045.tex.
+- v0.45b: "systematically" → "relentlessly" (user: 机械地、无情地).
+
+## v0.46 (2026-12-16): consistency with the new abstract; cuts; §3 two tasks, per user
+- §3 now has two tasks (reduce cost and latency of feedback from Nature; create new means of probing and simulating
+  Nature). Understanding is no longer a third task: per user it mainly serves the second, so the paragraph now opens
+  "Creating new means of probing Nature depends above all on human understanding" (knows what to measure or compute
+  next and which apparatus or formalism could reach it; "Understanding thus decides which loops are worth running",
+  as in the abstract), then the Riemann/Krenn evidence. The approximation-trust part and its §1 cross-ref were dropped.
+- One name for the loop: "discovery loop" (key point 1; §1 no longer says "agentic loop"/"scientific loop"; "agent"
+  defined once as "a foundation model equipped with tools and memory"). §1 ingredients now match the abstract.
+  Fig. 1 boxes Propose / Execute / Verify / Reflect.
+- Fewer terms: dropped "reward functions", "surrogate", "fast verifiers", "automated intelligence", "foundation models
+  for science", "verifiable signals" (→ "verification signals" as in the abstract); fewer \emph (amortizing, nested
+  loops, acceptance criteria). Key point 2 heading = §2 title; key point 3 matches the abstract.
+- Cut side details: Amdahl's law; Haldane "sharper bounds" follow-up; crystal-generator RL example; "AI now builds
+  such tools alongside humans"; "facilities designed for access by agents"; §2 repetition of the bits/atoms cost
+  ordering (now "do not differ in kind, only in cost").
+- Small: "AI-driven" → "AI-powered" (abstract, avoids driven/driven); "For now ... now" fixed; "language agent" → "AI
+  agent"; ending "Industrializing discovery in physics". Backups: scratchpad main_before_v046.tex,
+  fig_loop_before_v046.tex.
+
+## v0.47 (2026-12-16): one vocabulary for the loop, per user ("candidate", "update skills, memory" inconsistent)
+- The loop now has one object chain everywhere (abstract, Fig. 1 boxes and caption, §1, §2, §3):
+  the agent proposes a PLAN → executes it (computing or measuring) → a verifier judges the RESULT and returns a VERDICT
+  → the agent reflects and REVISES THE PLAN.
+- Replaced: "candidate(s)", "proposal(s)", "proposed (mathematical) solutions", "outcome", "answer" (for a verified
+  result), "ideas" (in "try thousands of ideas"); "strategy" in the abstract → "plan" (examples in §1: "a proof
+  strategy, a calculation or an experiment"). Dropped "memory" and "notes and reusable skills" from the loop (agent =
+  "a foundation model equipped with tools"); "reusable skills" remains only in §2 for standardization (qubit
+  calibration), a different idea. Fig. 1: Reflect box "revise the plan"; Propose box keeps "foundation model" so the
+  two ingredients sit on Propose and Verify.
+- Kept generic uses: "Ideas have become cheap" (with its citation), "answers to open research problems".
+
+## v0.48 (2026-12-16): flow pass, paragraph by paragraph, per user (logic, paragraphing, order, repetition)
+- Sentence links: "rounds of feedback" → "laps" (one word for a turn of the loop); physics-harder paragraph now says
+  why agents learned from bits ("As a result, ... verdicts that live in bits"; "rewards" → "verdicts"); dropped the
+  off-point "a formal proof either compiles or does not"; nested loops now say why ("cheaper loops filter what reaches
+  the more expensive ones"); §2 definition: "possible, but only where loops become cheap and standardized. Physics will
+  therefore be industrialized piece by piece after mathematics" (was "possible but not automatic. After mathematics
+  ..."), and "each brings its cost down in its own way" leads into the theory/computation/experiment paragraphs;
+  theory paragraph refers back to the §1 manuscripts; "the attempts made" → "the plans tried"; "The two form an outer
+  loop" → "Physics research and foundation models thus form an outer loop"; Feynman paragraph "pressing ... pressing"
+  → "matters more now than ever ... It matters now because".
+- Order: §3 task 1 now runs lower c → B/c (week→day) → turnaround as design goal → past experiments as verifiers
+  (SPU) → "Research investment should therefore go into verifiers, open benchmarks ..." (SPU leads into benchmarks).
+- Paragraphing: §1 trust paragraph split; "Mathematics and physics are thus moving toward each other" closes §1 as a
+  short bridge to §2. §2 engine paragraph split (engine | research trajectories and outer loop). China text split
+  (situation | argument and first step).
+- Repetition: §2 no longer restates the manuscript counts; §3 intro no longer repeats "posing problems worth solving"
+  (already "which questions about Nature are worth asking" in the Feynman paragraph).
+- Backup: scratchpad main_before_v048.tex.
+- v0.48b, per user (Shigang Ou's point: predicting Nature as the next verifier after coding and math): §1 adds "The
+  natural next verifier is prediction: a model states the result of an experiment before the result is revealed, and
+  Nature gives the verdict." §3 task 1, after the SPU sentence: "Such hidden results can serve not only to test models
+  but also to train them, making Nature itself a verifier in the outer loop." The training claim is ours, not SPU's
+  (SPU is a benchmark only), so it is not attached to that citation.
+
+## v0.49 (2026-12-16): user's \lw comments resolved; user cuts kept
+- User edits kept: title "Industrialization of Discovery in Physics"; evaluation/education paragraph commented out;
+  Riemann/Krenn understanding sentences cut to "A verified result is not yet an understood one, even in mathematics"
+  (Alpoge2026Remark); "rather than runs it" cut; other wording changes. Liu2026Gold and Krenn2022Understanding are no
+  longer cited (kept in refs.bib).
+- Comments resolved:
+  - cite dirac → Dirac1929 (Proc. R. Soc. Lond. A 123, 714–733; Crossref-verified), new bib entry.
+  - rm this paragraph → "Mathematics and physics are thus moving toward each other ..." removed.
+  - which year → "In his 1964 Messenger Lectures at Cornell University" (bib note: Cornell, November 1964).
+  - what is this → "Giving formal work to the machine does not leave physicists with less to do. In terms of the
+    discovery loop, what remains is everything that defines a loop."
+  - citation ??? → task-1 MLFF/Hamiltonian now cites DeePMD, MACE-MP, DeepH, HamGNN.
+  - not correct ("Physicists need not wait for stronger models") → "Physicists cannot build frontier models
+    themselves, but they can build the verifiers, the other ingredient of the loop."
+  - refer to the engine paragraph → the open-problem training argument moved into §2 (trajectories paragraph); the
+    China text now refers back to it instead of repeating it.
+- Qubit-calibration result moved from the §1 opening (now all mathematics, matching the abstract) to the §2
+  experiment paragraph, where it is discussed.
+- Other statements tightened for correctness: "a single verifier that is cheap, binary and complete" → "cheap and
+  unambiguous" (matches the abstract; "complete" was wrong for a proof checker); "The events of 2026 happened when they
+  did because frontier models crossed a threshold" → "suggest that frontier models have crossed a threshold";
+  "labs who develop frontier model" → "the laboratories that develop frontier models".
+- User draft before these fixes: scratchpad main_user_v049.tex.
+- v0.49b, per user: "Physicists cannot build frontier models themselves" → "Not all physicists take part in building frontier models, but all of them can build the verifiers, the other ingredient of the loop"; "In fact" → "Even so".
+
+## v0.50 (2026-12-16): leftovers after the user's cuts, per user
+- Alpöge citation now carries its claim: "A verified result is not yet an understood one, even in mathematics, as the
+  mathematician who found the Riemann proof acknowledges".
+- §3 task 1 no longer repeats the four MLFF/Hamiltonian citations; it refers to "the machine-learning force fields and
+  Hamiltonians of Section 2" (citations stay in §2).
+- §3 order: two tasks → who takes part (China, two paragraphs) → understanding → ending. The understanding paragraph,
+  now next to the ending that measures physics by understanding, opens "Finally, the second task, creating new means
+  of probing Nature, depends on human understanding."
+- Typo "mathmeatics" fixed; stray blank lines removed. Backup: scratchpad main_before_v050.tex.
+- v0.50b, per user ("新的计算方法，cite我JML的文章"): §3 task 2, after "New apparatus, algorithms and formalisms have
+  always done this", adds the example "A neural canonical transformation, for example, gives variational access to the
+  thermal properties of interacting fermions at low temperature, where quantum Monte Carlo methods face the fermion
+  sign problem" citing Xie2022NCT (Xie, Zhang, Wang, J. Mach. Learn. 1(1), 38–59, doi:10.4208/jml.220113; authors and
+  pages from Crossref; claim from arXiv:2105.08644 abstract). Year 2022 = vol. 1 (DOI registered 2022-03-29; Crossref
+  lists online publication 2024-03-21). This is the one self-citation, at the user's request; CLAUDE.md rule updated.
+- v0.50c, per user: after the NCT example, dropped "A machine-learning force field that merely replaces a first-principles calculation shortens a loop" (a leftover contrast with task 1 that broke the flow); now "Similarly, a machine-learning force field that reaches length and time scales beyond first-principles simulation opens a new loop".
+
+## v0.51 (2026-12-16): careful read-through, per user
+- Abstract: "such as those based on ... can also supply verification signals based on simulation of Nature" (based on
+  ×2) → "such as machine-learning force fields and Hamiltonians, can also supply verification signals by simulating
+  Nature". User's other abstract edits kept.
+- §1: "The natural next verifier is prediction" was a category slip (prediction is the task, Nature is the verifier) →
+  "The natural next step is prediction: ... and Nature gives the verdict."
+- §2 definition: dropped "AI makes this industrialization possible, but only where loops become cheap and
+  standardized" (repeated the paragraph's first sentence) → "After mathematics, physics will be industrialized piece
+  by piece, wherever its loops become cheap and standardized."
+- §2 outer loop: "Physics research is therefore ... a producer of it. Physics research and foundation models thus form
+  an outer loop" (therefore/thus, "Physics research" twice) merged into one sentence.
+- §3 Feynman: first sentence "matters more now than ever" clashed with the user's "It matters even more now" →
+  first sentence now "has always mattered", so the user's sentence carries the "now".
+- Stray blank lines removed. Backup: scratchpad main_before_v051.tex.
+- v0.51b, per user (task-2 paragraph: "[new experimental probe!]", "[better ending]"; the old AIMS example was an
+  agent running an existing instrument, not a new probe; user had removed it and the MLFF sentence): new experimental
+  probe = quantum gas microscope (Bakr, Gillen, Peng, Fölling, Greiner, Nature 462, 74–77 (2009),
+  doi:10.1038/nature08482; Crossref-verified; claim from arXiv:0908.0174 abstract: single atoms detected on individual
+  sites of a Hubbard-regime lattice; directly detect strongly correlated states). Paired with the NCT computational
+  example. New ending: "Such advances do not make an existing loop cheaper. They create loops that could not run before,
+  and so set the limits of what industrialized research can reach." → per user changed to "and so extend the reach of industrialized research." Qiu2026AIMS no longer cited (kept in refs.bib).
+
+## v0.52 (2026-12-16): every example checked for fit with the claim it illustrates, per user
+- Examples that fit and were kept: NS/700 manuscripts/Riemann (§1 opening); proof strategy/calculation/experiment
+  (plans); Riemann vs qubit (difficulty ≠ verification cost); proofs vs cryostats; unit tests and proof checkers;
+  crystal structure/wavefunction/phase boundary; wavefunction → DFT → MLFF chain; Haldane gap and area law (machine-
+  checked claims in mathematical physics); DeePMD/MACE-MP/DeepH/HamGNN (amortized verifiers); robot labs, AMASE, qubit
+  calibration with acceptance criteria (automated experiment); qubit agent trained on trajectories; derivations/code/
+  instrument control (formal parts); quantum gas microscope + NCT (new probes); Riemann acknowledgement (verified ≠
+  understood); industrial revolution (ending).
+- Fixed: (1) Wainrib was hung on "The events of 2026 suggest ... threshold", but it shows a capability threshold for
+  learning from lab feedback (Cell Painting screens; Sonnet 4.5 → 4.6) → now the example for "the model sets the
+  ceiling": "In a biology laboratory, for instance, an agent learned from experimental feedback only once the
+  underlying model was strong enough", then "The events of 2026 suggest that frontier models have now crossed such a
+  threshold in mathematics." (2) SPU sentence said "such hidden experimental results" right after "withheld from
+  publication", but the agreement statistic is from its public tasks and the fields are not physics → "A benchmark that
+  hides measured outcomes of chemistry, materials and biology experiments from agents found ...". (3) "as in strongly
+  correlated systems" → "as in many strongly correlated systems" (some are reliably solvable).
+- Backup: scratchpad main_before_v052.tex.
+- v0.52b, per user ("why jump from biology to mathematics?"): the engine paragraph made two points at once (model sets the ceiling; 2026 events = threshold crossed in mathematics). Dropped the 2026/mathematics sentence; Wainrib now supports only the ceiling claim, without the field label: "Even the same experimental feedback helps an agent only when the underlying model is strong enough to use it."
+- v0.52c, user edit: model-ceiling sentence and Wainrib removed; engine merged into the trajectories paragraph. Grammar fixed: "The engine itself improves through the research it carries out." Wainrib2026Lab no longer cited (kept in refs.bib).
+
+## v0.53 (2026-12-16): another simplification pass, same standard (one point per paragraph, no side claims)
+- §1 "why mathematics came first": cut "Frontier models are also trained heavily on mathematical reasoning, so both
+  ingredients are at their strongest in mathematics" — an uncited second reason that undercut the paragraph's (and the
+  abstract's) claim that verification cost is the main factor.
+- §2 experiment paragraph: its closing sentence also summarized computation ("Loops that close within computation,
+  or ...") → now about experiment only: "Experimental loops that run through standardized instruments and autonomous
+  laboratories can be industrialized now."
+- §3 task 1 split in two: shortening loops (instruments, learned models, B/c, turnaround) | past experiments as
+  verifiers (SPU, training, investment). Stray blank lines removed. Backup: scratchpad main_before_v053.tex.
