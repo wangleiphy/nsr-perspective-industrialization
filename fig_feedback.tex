@@ -1,25 +1,21 @@
-% Figure 1: verification feedback cost across theory, computation and experiment.
+% Figure 2: verification feedback cost across theory, computation and experiment.
 % Icons are the original artwork from the "Physics at the Dawn of AGI" slides (figures/icon_*.png);
 % the axis is redrawn in the same style, and the caption text is folded into the figure.
 \begin{tikzpicture}[x=1cm,y=1cm,
     lab/.style={font=\large\bfseries},
-    fb/.style={font=\footnotesize,align=center,text width=3.6cm},
     tick/.style={font=\small\bfseries\sffamily,text=expcol},
     push/.style={-{Stealth[length=8pt,width=8pt]},line width=2.2pt,draw=gray!55},
     pushlab/.style={font=\footnotesize\itshape,text=gray!30!black}]
 
   % ---------------- icons (original artwork) ----------------
-  \node at (2,6.25)  {\includegraphics[width=2.9cm]{figures/icon_theory.png}};
-  \node at (6,6.25)  {\includegraphics[width=2.9cm]{figures/icon_computation.png}};
-  \node at (10,6.25) {\includegraphics[width=2.9cm]{figures/icon_experiment.png}};
+  \node at (2,5.55)  {\includegraphics[width=2.9cm]{figures/icon_theory.png}};
+  \node at (6,5.55)  {\includegraphics[width=2.9cm]{figures/icon_computation.png}};
+  \node at (10,5.55) {\includegraphics[width=2.9cm]{figures/icon_experiment.png}};
 
-  % ---------------- labels + what one feedback cycle is ----------------
-  \node[lab,text=theorycol!85!black] at (2,4.45)  {Theory};
-  \node[lab,text=compcol!85!black]   at (6,4.45)  {Computation};
-  \node[lab,text=expcol]             at (10,4.45) {Experiment};
-  \node[fb] at (2,3.75)  {symbolic check,\\ formal proof};
-  \node[fb] at (6,3.75)  {converged simulation\\ (DFT, QMC, MD)};
-  \node[fb] at (10,3.75) {sample, cool-down,\\ measurement};
+  % ---------------- labels ----------------
+  \node[lab,text=theorycol!85!black] at (2,3.75)  {Theory};
+  \node[lab,text=compcol!85!black]   at (6,3.75)  {Computation};
+  \node[lab,text=expcol]             at (10,3.75) {Experiment};
 
   % ---------------- the cost axis ----------------
   \shade[left color=theorycol,right color=compcol] (-0.1,2.78) rectangle (6.0,3.02);
@@ -31,6 +27,6 @@
     \node[tick] at (\x,2.35) {\t};
     \node[font=\small\bfseries,text=\c] at (\x,1.92) {\d};
   }
-  \node[font=\normalsize] at (6.0,1.35) {verification feedback cost per loop};
+  \node[font=\normalsize] at (6.0,1.35) {verification feedback cost};
 
 \end{tikzpicture}

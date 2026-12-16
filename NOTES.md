@@ -779,3 +779,5 @@ the cost of feedback from Nature, create new means to probe Nature, understand N
 - v0.55b, per user ("too much"): Fig. 1 grey scientific-method labels removed; centre now reads only "automated scientific method"; radius back to 3.0; caption sentence on the grey labels removed. The definition and Feynman citation stay in §1.
 - v0.55c, per user: Fig. 1 centre reads as one sentence, "AI discovery loop is automated scientific method".
 - v0.55d, per user: key point 3 "Give up formal work to the machine" → "Hand over formal work to the machine" (main.tex, README).
+- v0.56, per user: Fig. 2 descriptor lines removed ("symbolic check, formal proof"; "converged simulation (DFT, QMC, MD)"; "sample, cool-down, measurement"); icons and labels moved down to close the gap; axis label "per loop" → "per lap" (matches Fig. 1 and text). Backup: scratchpad fig_feedback_before_v056.tex.
+- v0.56b, per user: Fig. 2 axis label is just "verification feedback cost" ("per lap" left to the text).
