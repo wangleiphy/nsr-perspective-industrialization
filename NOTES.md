@@ -778,3 +778,4 @@ the cost of feedback from Nature, create new means to probe Nature, understand N
   fig_loop_before_v055.tex, main_before_v055.tex.
 - v0.55b, per user ("too much"): Fig. 1 grey scientific-method labels removed; centre now reads only "automated scientific method"; radius back to 3.0; caption sentence on the grey labels removed. The definition and Feynman citation stay in §1.
 - v0.55c, per user: Fig. 1 centre reads as one sentence, "AI discovery loop is automated scientific method".
+- v0.55d, per user: key point 3 "Give up formal work to the machine" → "Hand over formal work to the machine" (main.tex, README).

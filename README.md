@@ -14,7 +14,7 @@ A Perspective for *National Science Review*, by Lei Wang, Yong Xu, Hongjun Xiang
   automated scientific method at work.
 - **Industrialization of physics research.** Physics research will be industrialized piece by piece, starting where
   verification is cheap and standardized, so that loops can run at scale.
-- **What remains for physicists.** Give up formal work to the machine and focus on reality. Relentlessly reduce the
+- **What remains for physicists.** Hand over formal work to the machine and focus on reality. Relentlessly reduce the
   cost and latency of feedback from Nature, and, guided by human understanding, create new means of probing and
   simulating Nature.
 
