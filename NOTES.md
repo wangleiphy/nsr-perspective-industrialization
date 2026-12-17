@@ -885,3 +885,14 @@ the cost of feedback from Nature, create new means to probe Nature, understand N
   the other long entries (backup: scratchpad refs_before_v058c.bib). The reported missing DOIs (Szymanski, Liang,
   Bakr) were an artifact of a truncated excerpt; all three DOIs are in refs.bib and print.
   Also: Tu2026SPU title braced so the benchmark name keeps its capitals.
+
+## v0.59 (2026-12-17): caution against benchmark culture; Jinguo Liu acknowledged
+- Comments from Jinguo Liu (刘金国): theory problem lists / Lean / comparator; computation as algorithm innovation and
+  benchmark-driven; lab routes (robot arms vs digitized instruments) and private data. Reviewed in chat; not yet added
+  except as below. Physics analogues of Formal Conjectures surveyed (Physlib/HepLean, Lean4PHYS, OpenProblemBench,
+  CritPt, TPBench, CMT-Benchmark): none is a Lean-formalized open-problem list.
+- Per user: new short paragraph after task 2: industrializing research ≠ turning everything into a benchmark;
+  benchmarks fix objectives in advance and can drift from Nature; stepping stones [Stanley2015Greatness]; "the final
+  verifier is Nature". Stanley & Lehman, Why Greatness Cannot Be Planned (Springer, 2015), verified on Crossref
+  (DOI 10.1007/978-3-319-15524-1).
+- Acknowledgements: "Di Luo, Jinguo Liu and Shigang Ou" (order per user).
