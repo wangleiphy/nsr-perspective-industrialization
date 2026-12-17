@@ -782,3 +782,106 @@ the cost of feedback from Nature, create new means to probe Nature, understand N
 - v0.56, per user: Fig. 2 descriptor lines removed ("symbolic check, formal proof"; "converged simulation (DFT, QMC, MD)"; "sample, cool-down, measurement"); icons and labels moved down to close the gap; axis label "per loop" → "per lap" (matches Fig. 1 and text). Backup: scratchpad fig_feedback_before_v056.tex.
 - v0.56b, per user: Fig. 2 axis label is just "verification feedback cost" ("per lap" left to the text).
 - v0.56c, by user: Fig. 1 caption drops "The cost per lap, $c$, sets the pace." (laps now explained only in the text and the Fig. 2 caption).
+
+## v0.57 (2026-12-17): user's abstract polish; loop naming; understanding folded into task 2
+- Abstract (user's rewrite kept): grammar fixed ("becomes increasingly more capable" → "become increasingly capable";
+  "the speed of AI transforming" → "the speed at which AI transforms"; "Nature, where the verifications can be" →
+  "Nature, whose verdicts can be"); "with new experimental apparatus" → "such as new experimental apparatus". The
+  abstract no longer mentions human understanding (user cut).
+- §1: the loop is named at first use ("a loop of four steps, which we call the discovery loop (Fig. 1)"); the old
+  closing "We call it the discovery loop" removed; the scientific-method definition is now its own paragraph; second
+  Fig. 1 reference dropped.
+- §2 computation: "all the way down to experiment" → "and ultimately against experiment" (the chain runs up the scales).
+- §3: the separate "Finally, the second task ... depends on human understanding" paragraph (after the China
+  paragraphs) is folded into the task-2 paragraph as one sentence: "Opening new loops is guided mainly by human
+  understanding: ...". Dropped with it: "Understanding thus decides which loops are worth running", "Without
+  understanding, loops only produce results", and the Alpoge remark that a verified result is not yet understood
+  (Alpoge2026Remark is still cited in §1). The closing paragraph now follows the China paragraphs directly.
+  Backup: scratchpad main_before_v057.tex.
+- v0.57b, user edits: §1 loop named "the AI discovery loop"; task-2 side remark now "calls for human understanding
+  and creativity", followed by "Understanding tells a physicist which quantity is worth measuring or computing next;
+  creativity is needed to invent the apparatus or formalism that can reach it."
+- v0.57c, per user ("ending is weak": industrialization enhances mastery of Nature, hopefully also understanding):
+  closing paragraph rewritten: mastery → "Mastery, however, is not understanding" → steam engines ran about a century
+  before anyone understood them, and the effort to understand them gave us thermodynamics (uncited; Newcomen engine
+  1712, Carnot 1824) → hope that industrialization of discovery likewise enhances understanding → "That part of the
+  work remains ours." Old ending ("which parts of our work were the loop, and which were the reason for running it")
+  removed.
+- v0.57d, per user ("really?"): "ran for about a century before anyone understood them" was overstated (Watt drew on
+  contemporary heat science). Now: "Steam engines were built and improved for about a century without a theory of
+  their efficiency. By asking whether the motive power of heat has a limit, Carnot laid the foundation of
+  thermodynamics." Carnot's opening question checked against the Réflexions (1824) translation; uncited.
+- v0.57e, per user: ending made a chain: "Practical steam engines came more than a century before thermodynamics
+  [Newcomen 1712, Carnot 1824]. Carnot founded thermodynamics by asking whether the motive power of heat has a limit.
+  Explaining thermodynamics in terms of atoms in turn led to statistical physics." Uncited general history; no names
+  or dates for statistical physics in the text.
+- v0.57f, per user (closing now ends "understanding of Nature as well as Intelligence"; "That part of the work remains
+  ours" removed by user): polished; Carnot and statistical-physics sentences joined; new bridge sentence echoing the
+  §2 engine metaphor: "The engine of industrialized research is a foundation AI model, and we do not yet understand
+  why it works." Last sentence: "We hope that industrializing discovery will likewise enhance human understanding of
+  Nature as well as of intelligence." Typo in the China paragraph fixed ("use them for seriously" → "use them seriously").
+- v0.57g, per user (China paragraphs came from their earlier note; keep only the key message): the two China
+  paragraphs merged into one about who takes part in the outer loop: Chinese physicists mostly use foreign models, so
+  their trajectories go to those providers; causality runs the other way (serious use is how domestic models catch up);
+  first step = collect trajectories with verifiers under rules on consent, provenance and credit; closing line kept.
+  Dropped: "a gap in model capability is often decisive"; "Domestic models currently trail the frontier on
+  research-level tasks, and their developers have so far not made fundamental science a primary target"; "models that
+  they neither control nor shape"; "Distilling existing models can only follow the frontier; training on science can
+  advance it"; "Not all physicists ... all of them can build the verifiers"; funding agencies coordinating with
+  institutions and frontier labs. Ending: Carnot sentence removed ("Practical steam engines came more than a century
+  before thermodynamics, and explaining thermodynamics in terms of atoms in turn led to statistical physics.").
+  Backup: scratchpad main_before_v057g.tex.
+- v0.57h, per user ("who takes part in the outer loop" unclear): China paragraph now opens "Through the outer loop,
+  the research of physicists trains the models they use (Section 2). This raises a question for China: whose models
+  learn from the research of Chinese physicists?"; the later Section 2 reference removed.
+- v0.57i, per user ("not clear"): China paragraph's last sentence "Closing this outer loop would let models grow
+  through science, and let science grow with its own models" → "When the research trajectories of Chinese physicists
+  train domestic models, the outer loop closes within China: scientific use improves the models, and the improved
+  models serve science in return."
+- v0.57j, per user (read ../2026API建议 for an ending; the user lifted the "suggestion.md not used" rule for this):
+  China paragraph now ends "The greatest asset of Chinese science is the insight and judgment of its researchers. In
+  the age of AI, this asset is produced every day in the form of research trajectories." Adapted from api.md
+  ("中国科学院最宝贵的财富，是一线科研人员的智识与判断——在大模型时代，这份财富每一天都在以'人机交互轨迹'的形式被生成").
+  (Applied after the user's own edit, which replaced the old ending with "..." and rewrote the frontier sentence;
+  grammar fixed there: "which is currently developed outside China. So" → "which are currently developed outside
+  China, so".)
+- v0.57k, per user: China paragraph ending replaced by the suggestion.md closed-loop sentence: "Domestic models would
+  then grow through research, and Chinese science would gradually depend less on foreign models." (asset/judgment
+  sentences removed).
+- v0.57l, per user ("grow through research" unclear): → "Domestic models would then learn from the research of
+  Chinese physicists, and Chinese science would gradually depend less on foreign models." (answers the paragraph's
+  opening question "whose models learn from the research of Chinese physicists?").
+- v0.57m, per user: asset/judgment sentences folded back in before the concrete step, which now reads "collect these
+  trajectories systematically, together with their verifiers, ..."; paragraph still ends "Domestic models would then
+  learn from the research of Chinese physicists, and Chinese science would gradually depend less on foreign models."
+- v0.57n, user rewrote the closing paragraph and the China paragraph's last sentence ("Chinese AI models would then
+  grow through this outer loop, and scientific research in China would gradually depend less on foreign models").
+  Grammar fixed in the closing: "than any physicists combined" → "than all physicists combined"; "steam engines rus for
+  century before thermodynamics explaining its limit and statistical physics explaining them in terms of atoms" →
+  "ran for more than a century before thermodynamics explained their limit and statistical physics explained heat in
+  terms of atoms"; "of Nature, as well as, intelligence" → "of Nature, as well as of intelligence".
+
+## v0.58 (2026-12-17): trajectories and outer loop made explicit; consistency pass
+- §2: trajectories defined as the by-product of the discovery loop: "Every discovery loop leaves behind a record of
+  its laps: the problem posed, the plans proposed, the tools called, the dead ends and, above all, the verdicts of the
+  verifiers. Such records, called research trajectories, are ..."; outer loop now "an outer loop around the discovery
+  loops" (says what it is outer to).
+- §3 task 1: "making Nature itself a verifier in the outer loop" → "so that verdicts from Nature feed the outer loop"
+  (verifiers belong to the discovery loop).
+- Consistency: abstract "AI-powered discovery loop" → "AI discovery loop" (matches §1, Fig. 1, key point 1); §3
+  "into the world of atoms" → "to the world of atoms" (matches abstract); key point 3 "guided by human understanding"
+  → "guided by human understanding and creativity" (matches §3 task 2); header comment version updated.
+- Left as the user wrote it: "Chinese AI models would then grow from these interactive trajectories" ("interactive"
+  appears only here). Backup: scratchpad main_before_v058.tex.
+- v0.58b proofread (user's edits since v0.58 kept: "tend to use"; "interactive" dropped). Fixed: §1 "Within physics,
+  theory, computation and experiment typically close their loops" (read as a four-item list) → "Within physics, the
+  loops of theory, computation and experiment typically close at increasing cost". No spelling errors or doubled
+  words found; others reported to the user, not applied.
+- v0.58c, per user ("fix all"): §2 "In theory/In computation/In experiment" → "For theory/For computation/For
+  experiment" ("in theory" read as a hedge); §3 "The task of physicists now" → "The aim of physicists now" (the next
+  paragraph has two tasks); closing: "explained their limit" → "explained the limit of their efficiency"; last
+  sentence (user's capital "Intelligence" kept, parallel to "Nature") → "We hope that it will also enhance human
+  understanding, of Nature as well as of Intelligence." refs.bib: Tu2026SPU author list cut to six + "others" like
+  the other long entries (backup: scratchpad refs_before_v058c.bib). The reported missing DOIs (Szymanski, Liang,
+  Bakr) were an artifact of a truncated excerpt; all three DOIs are in refs.bib and print.
+  Also: Tu2026SPU title braced so the benchmark name keeps its capitals.

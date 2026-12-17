@@ -1,7 +1,7 @@
 % =====================================================================
 %  Industrializing the Discovery of New Physics
 %  Perspective for National Science Review (NSR)
-%  Draft v0.41 -- 2026-12-15 (three sections: the discovery loop,
+%  Draft v0.58 -- 2026-12-17 (three sections: the discovery loop,
 %  industrialization of physics research, what remains for physicists)
 %
 %  Compile:  latexmk -pdf main.tex      (pdflatex + bibtex)
@@ -59,26 +59,23 @@ Mathematics has entered an era of industrialization, in which AI systems from
 frontier laboratories produce mathematical results at scale. These advances
 rest on two ingredients: foundation AI models whose reasoning ability matches
 and even surpasses that of human experts, and verifiers that check the
-results quickly and reliably. The two ingredients are
+results quickly and reliably. The two ingredients are then
 combined into a discovery loop: AI \emph{proposes} a plan,
 \emph{executes} it, gets a \emph{verdict} from the verifier, and then
-\emph{reflects} before trying again. As foundation models grow more capable,
-how fast AI transforms a field is set mainly by the cost of verification.
+\emph{reflects} before trying again. As foundation models become increasingly capable,
+the speed at which AI transforms a research field is set mainly by the cost of verification.
 Mathematical proofs can be verified quickly, unambiguously and entirely in
-silico. The ultimate verifier of physics, by contrast, is Nature, and
-verification against Nature can be expensive and noisy. Industrializing
-physics research with AI will therefore be more challenging than
+silico. On the other hand, the ultimate verifier of physics is Nature, whose verdicts can be expensive and noisy. Therefore, industrializing
+physics research with AI will be more challenging than
 industrializing mathematics. We argue that it will nevertheless happen,
-because the AI-powered discovery loop is nothing but the scientific method
-that has driven physics for centuries, now automated. Industrializing discovery in physics calls for two efforts from
+because the AI discovery loop is nothing but the scientific method
+that has driven physics for centuries, now automated. Industrializing physics discovery calls for two efforts from
 physicists. The first is to relentlessly reduce the cost and latency of
 collecting feedback from Nature. Besides high-throughput autonomous
 laboratories, efficient and accurate computational approaches,
 such as machine-learning force fields and Hamiltonians, can also supply
 verification signals by simulating Nature. The second is to create new means of probing and simulating Nature,
-with new experimental apparatus and computational methods. In this regard, we
-find that human understanding remains indispensable in the age of AI, because
-it lies outside the loop: it decides which loops are worth running. Through
+such as new experimental apparatus and computational methods. Through
 these efforts, the industrialization of discovery in physics will carry the
 impact of AI from the world of bits to the world of atoms.
 \end{abstract}
@@ -96,7 +93,8 @@ industrialization of physics research
   run at scale.
   \item \textbf{What remains for physicists.} Hand over formal work to the
   machine and focus on reality. Relentlessly reduce the cost and
-  latency of feedback from Nature, and, guided by human understanding, create
+  latency of feedback from Nature, and, guided by human understanding and
+  creativity, create
   new means of probing and simulating Nature.
 \end{itemize}
 
@@ -129,23 +127,26 @@ independently checked.
 
 This progress rests on two ingredients: foundation models whose reasoning
 ability matches and even surpasses that of human experts, and verifiers that check the results quickly and reliably. The two ingredients are
-combined into a loop of four steps (Fig.~\ref{fig:loop})~\cite{Yao2022ReAct}.
+combined into a loop of four steps, the \emph{AI discovery loop}
+(Fig.~\ref{fig:loop})~\cite{Yao2022ReAct}.
 A foundation model equipped with tools, which we call an agent, proposes a
 plan, such as a proof strategy, a calculation or an experiment. The agent
 executes the plan by computing or measuring. A verifier judges the result and
 returns a verdict. The agent then reflects on the verdict, revises the plan
-and proposes again. By the scientific method we mean
+and proposes again.
+
+By the scientific method we mean
 the cycle of conjecture and test by which physics finds new laws. Feynman
 described it in three steps: first guess a law, then compute its
 consequences, and then compare the result with experiment. ``If it disagrees
 with experiment it is wrong''~\cite[ch.~7]{Feynman1965Character}. A guess
 that fails is revised and tested again, so the method is itself a loop. The
-discovery loop has the same steps (Fig.~\ref{fig:loop}): proposing is
+discovery loop has the same steps: proposing is
 guessing, executing is computing the consequences or performing the
 experiment, verifying is comparing the result with Nature, and reflecting is
 revising the guess. The loop is
 therefore not merely similar to the scientific method; it \emph{is} the
-scientific method. We call it the \emph{discovery loop}.
+scientific method.
 
 How fast a discovery loop makes progress depends on how often it can be closed. Suppose a research project has a budget $B$ and each lap of its loop
 costs $c$. The project then runs about $N\sim B/c$ laps. A
@@ -182,8 +183,8 @@ result is revealed, and Nature gives the verdict.
   \label{fig:feedback}
 \end{figure}
 
-Within physics, theory, computation and experiment typically close their
-loops at increasing cost, moving from bits to atoms (Fig.~\ref{fig:feedback}). A theoretical argument can be
+Within physics, the loops of theory, computation and experiment typically
+close at increasing cost, moving from bits to atoms (Fig.~\ref{fig:feedback}). A theoretical argument can be
 checked in minutes. A computational result, such as a crystal structure, a variational wavefunction
 or a phase boundary, costs hours to days of supercomputer time to evaluate.
 An experimental result requires a sample to be grown, a device to be
@@ -224,7 +225,7 @@ standardized. Theory, computation and experiment do not differ in kind,
 only in cost (Fig.~\ref{fig:feedback}), and each brings its cost down in its
 own way.
 
-In theory, industrialization requires that claims be checked by machine. If
+For theory, industrialization requires that claims be checked by machine. If
 physical claims and the approximations behind them were stated in a form that
 a machine can check, parts of theoretical physics would enter the regime that
 mathematics now enjoys~\cite{Krippendorf2026Formal}. The first steps have been
@@ -238,7 +239,7 @@ supported, into a verified statement on which other loops can build. Today AI pr
 textbooks; tomorrow they will reach problems whose answers physicists do not
 know.
 
-In computation, industrialization rests on amortizing expensive verifiers: pay once to train a cheap learned model that imitates the
+For computation, industrialization rests on amortizing expensive verifiers: pay once to train a cheap learned model that imitates the
 verifier, then query the learned model many times. Machine-learning force
 fields are trained on first-principles energies and forces and then evaluate
 new configurations at a tiny fraction of the first-principles
@@ -247,9 +248,9 @@ fields covering most of the periodic table~\cite{Batatia2023MACEMP}. Machine-lea
 self-consistent cycle of density functional
 theory~\cite{Li2022DeepH,Zhong2023HamGNN}. Because an agent exploits
 whatever a learned model gets wrong, learned models must in turn be checked
-against more accurate methods, all the way down to experiment.
+against more accurate methods and ultimately against experiment.
 
-In experiment, the cost of verification is dominated by matter: samples,
+For experiment, the cost of verification is dominated by matter: samples,
 instruments and human hands. Autonomous laboratories are the factories of
 industrialized research. Robots prepare and characterize samples around the
 clock~\cite{Burger2020Robot,Szymanski2023ALab}, and some laboratories already
@@ -272,16 +273,17 @@ judgment still connects the loops.
 Verifiers, instruments and autonomous laboratories are the machinery of
 industrialized research, and a foundation AI model is its
 engine. The engine itself
-improves through the research it carries out. Every loop records the
-problem posed, the plans tried, the tools called, the dead ends and, above
-all, the verdicts of the verifiers. Such \emph{research trajectories} are
-exactly the data from which agents learn. The qubit-calibration agent, for
+improves through the research it carries out. Every discovery loop leaves
+behind a record of its laps: the problem posed, the plans proposed, the tools
+called, the dead ends and, above all, the verdicts of the verifiers. Such
+records, called \emph{research trajectories}, are exactly the data from which
+agents learn. The qubit-calibration agent, for
 example, was obtained by fine-tuning a language model on validated
 trajectories distilled from expert operators~\cite{Xu2026Vibe}. Trajectories on open problems are especially valuable. Their answers are not
 in any training data, so a model cannot pass their verifiers by recall, which
 makes open problems the most demanding training ground for long-horizon
 reasoning. Physics research is therefore not only a consumer of AI capability
-but also a producer of it, in an \emph{outer loop}: scientists supply real problems and verified
+but also a producer of it, in an \emph{outer loop} around the discovery loops: scientists supply real problems and verified
 trajectories, model developers train on them, and stronger models return to
 the laboratory.
 
@@ -300,8 +302,8 @@ such formal parts, whether derivations in theory, code in computation, or
 instrument control and data analysis in experiment. Physicists can give these
 parts to the machine and pay more attention to reality: to which questions
 about Nature are worth asking, which models capture the real system, and
-whether a result agrees with what is measured. The task of physicists now is to carry the impact of AI from
-the world of bits into the world of atoms.
+whether a result agrees with what is measured. The aim of physicists now is to carry the impact of AI from
+the world of bits to the world of atoms.
 
 Giving formal work to the machine does not leave physicists with less to do.
 In terms of the discovery loop, what remains is everything that
@@ -327,8 +329,8 @@ parallel, at no further experimental cost. A benchmark that hides measured outco
 chemistry, materials and biology experiments from agents found that the
 agents agreed far more with one another than with the
 measurements~\cite{Tu2026SPU}. Such hidden results can serve not
-only to test models but also to train them, making Nature itself a verifier
-in the outer loop. Research investment should therefore
+only to test models but also to train them, so that verdicts from Nature
+feed the outer loop. Research investment should therefore
 go into verifiers, open benchmarks and instruments with programmable
 interfaces, not only into models.
 
@@ -342,7 +344,10 @@ access to the thermal properties of interacting fermions at low temperature,
 where quantum Monte Carlo methods face the fermion sign
 problem~\cite{Xie2022NCT}. Such advances do not make an existing loop
 cheaper. They create loops that could not run before, and so extend
-the reach of industrialized research.
+the reach of industrialized research. At this stage, opening new loops calls
+for human understanding and creativity. Understanding tells a physicist which
+quantity is worth measuring or computing next; creativity is needed to invent
+the apparatus or formalism that can reach it.
 
 %Understanding is also what evaluation and education now require. At a summer school, more than a hundred students tackled
 %physics research problems with agents. Domain experts reviewed the 84
@@ -355,49 +360,30 @@ the reach of industrialized research.
 %decompose a problem, to verify the results and to interpret them. Thinking
 %can be outsourced; understanding cannot.
 
-Industrialization also raises a question of who takes part. At the research
-frontier, a gap in model capability is often decisive, so researchers use the
-strongest models available. In China, as elsewhere, these are mostly a few
-models developed outside China. Domestic models currently trail the frontier
-on research-level tasks, and their developers have so far not made
-fundamental science a primary target. As a result, Chinese physicists who work
-with agents rely on models that they neither control nor shape. Their
-research trajectories also go to the model providers along with their
-queries, instead of improving domestic models.
+Through the outer loop, the research of physicists trains the models they
+use (Section~\ref{sec:industrialization}). This raises a question for China:
+whose models learn from the research of Chinese physicists? At the research
+frontier, physicists tend to use the strongest models available, which are currently
+developed outside China, so
+the research trajectories of Chinese physicists go to those model providers
+rather than improving domestic models. It is tempting to conclude that
+domestic models must catch up before scientists can use them seriously. The
+causality more likely runs the other way. Research trajectories on open
+problems are what improves models, so serious scientific use is how
+domestic models can catch up. The greatest asset of Chinese science is the
+insight and judgment of its researchers. In the age of AI, this asset is
+produced every day in the form of research trajectories. A concrete first
+step is to collect these trajectories systematically, together with their
+verifiers, under clear rules on consent, provenance and credit for the
+scientists whose work they record. Chinese AI models would then grow from 
+these trajectories, and scientific research in China would gradually depend less on foreign models.
 
-It is tempting to conclude that
-domestic models must catch up before scientists can use them seriously. The causality more likely runs the
-other way. Research trajectories on open problems are what improves models
-through the outer loop (Section~\ref{sec:industrialization}), so serious
-scientific use is how domestic models can catch up. Distilling existing
-models can only follow the frontier; training on science can advance it.
-Not all physicists take part in building
-frontier models, but all of them can build the
-verifiers, the other
-ingredient of the loop. A concrete
-first step is to collect high-quality research trajectories systematically,
-together with their verifiers. Funding agencies could coordinate this effort
-with academic institutions and the laboratories that develop
-frontier models, under clear rules on
-consent, provenance and credit for the scientists whose work the trajectories
-record. Closing this outer loop would let models grow through science, and let
-science grow with its own models. 
-
-Finally, the second task, creating new means of probing Nature, depends on
-human understanding. A physicist who understands a system knows which quantity is
-worth measuring or computing next, and which new apparatus or formalism could
-reach it. Understanding thus decides which loops are worth running. Without
-understanding, loops only produce results. A verified result is not yet an understood one,
-even in mathematics, as the mathematician who found the Riemann proof
-acknowledges~\cite{Alpoge2026Remark}.
-
-The industrial revolution did not remove the need to decide what to make and
-why; it made that decision matter more. Industrializing discovery in physics will do the same. Machines will soon run more loops than any community of physicists
-could. The measure of this new kind of physics will not be how many results it
-produces, but how much of Nature we come to understand that we did not
-understand before. Industrialization will not make physicists obsolete. It
-will make clear which parts of our work were the loop, and which were the
-reason for running it.
+Industrializing discovery in physics will greatly enhance our mastery of
+Nature. Machines will soon run more loops than all physicists combined.
+However, mastery is not understanding. Practical steam engines ran for more
+than a century before thermodynamics explained the limit of their efficiency and statistical
+physics explained heat in terms of atoms. We hope that it will also enhance human
+understanding, of Nature as well as of Intelligence.
 
 \section*{Acknowledgements}
 We thank the participants of the 463rd Shuangqing Forum of the National
